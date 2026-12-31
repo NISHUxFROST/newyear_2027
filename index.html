@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Our Forever Tree — New Year 2027 Edition</title>
+
+  <!-- =========================================================================
+       ✏️ EDIT EVERYTHING HERE — THIS IS THE ONLY SECTION YOU NEED TO TOUCH!
+       Change any text inside the quotes ('...') below. Do NOT delete commas or quotes.
+       ========================================================================= -->
+  <script>
+    window.CONFIG = {
+      /* ---------------- 1. NAMES, DATES & PASSCODE ---------------- */
+      browserTitle: 'Our Forever Tree — New Year 2027 Edition', // Text shown on browser tab
+      startDate: '2025-06-23T00:00:00',                         // Date your tree starts growing from
+      newYearTarget: '2027-01-01T00:00:00',                     // Countdown target date
+
+      passcode: '2306',                                         // 4-digit Secret Gate passcode
+      passcodeHint: 'The day our story took root (DDMM)',       // Hint shown if she taps "Hint"
+
+      herName: 'Meri Babbuuu',                                       // Her name / nickname
+      yourName: 'Yours Nishhuu',                                // Your name / sign-off
+      trunkInitials: 'A + N',                                   // Initials carved into the tree trunk
+      hudTitle: 'For My Anshudiiiii',                                  // Top-left title above the live timer
+
+      /* ---------------- 2. SECRET GATE TEXT ---------------- */
+      gateEyebrow: 'Secret Garden Gate',
+      gateTitle: 'Our Forever Tree',
+      gateSubtitle: 'New Year 2027 Edition',
+
+      /* ---------------- 3. YOUR 3-PAGE NEW YEAR LETTER ---------------- */
+      letter: {
+        dockLabel: '2027 Letter',                               // Button text on the bottom bar
+        sealedEyebrow: 'Sealed For You',
+        envelopeTitle: 'New Year 2027 Letter💌',
+        sealHint: 'Tap the crimson wax seal to break it open',
+        countdownSuffix: 'until 2027',
+        reachedText: 'Happy New Year 2027 My Heartbeattuu!💘✨',
+        signOffPrefix: 'Forever yours💝,'
+      },
+      letterPages: [
+        {
+          heading: 'Dearest Meri Babbuuu,',
+          body: "Iss nayi saal pe meri trf se ek chotisi surprise apni partner ke liye aur ye surprise hamarey dil se sidha jaakey judegi i hope meri bacchi aur hamari family ko iss saal dhelll saali khushiyaan acchi success aur ekdm healthy trikey se sbkch miley \n\nJune 23rd 2025 meri life ke bestest dates me se ek rhegi kaisey ham ekdusrey se milkey baatei chlu kiye aur fir aaj yha tk ka safar"
+        },
+        {
+          heading: 'Through Every Season',
+          body: "Har ek season hamnei apas mei saath rehkey guzara din ki pehli subah se raatki aakhiri waqt tk ekdm boht achesey time spent kia boht saari moments experience kia live chahey woh hamara hasi mazak yaa fir tumhara ruthna mera manana se lekey ahmm ahmm wali cheezei\n\nAgr mai ek pal ko naa rhun toh iss page ko wps kholna aur hamari har ek memories ko wps go through karna aur end mei jo man mei wish rhey likh daalna woh mujh tk pohch jaayega meri bacchiii ki har ek wish puri hogi"
+        },
+        {
+          heading: 'Here Is To 2027 & Beyond',
+          body: "Meri wish 2027 mei bs yhi hai ki meri anshudiiii hmesha khush rhey woh khush toh maano mujhey duniya ki sari khushi milgyi\n\nAnd last but not the least I REALLY LOVEEE YOUUU ALOT MYYY GIRLFIEEEE WORDS KAM PDJAYENGEY DESCRIBE KARTEY KARTEY KI KITNA ZYDA PYAAR HO CHUKA HAI AUR MAI BOHT LUCKY HUN KI MERI ANSHUUDIIII MERI BANDIII HAIIII MERI SBKCH💟"
+        }
+      ],
+
+      /* ---------------- 4. MEMORY ORBS ON THE TREE ---------------- */
+      // Past/present dates bloom as glowing golden orbs; future dates stay sealed as Time Capsules!
+      milestones: [
+        {
+          id: 'm1',
+          date: '2025-06-23T00:00:00',
+          title: 'Day 1: The Seed Was Planted',
+          icon: '🌱',
+          message: '💝The very first day our story took root. Life ki sabsey bestest cheez hui ki tumsey mai mila💝',
+          imageUrl: '' // Optional: paste an image link here if you want a photo inside this memory
+        },
+        {
+          id: 'm2',
+          date: '2025-07-23T00:00:00',
+          title: 'Our First Month',
+          icon: '🌿',
+          message: '💝Thirty days of realizing ki kitna accha aur andar se sukoon sa lagta tumsey baat karkey aur man krta bs tumharey paas hi rhu din raat baatei suntey aur kartey💝',
+          imageUrl: ''
+        },
+        {
+          id: 'm3',
+          date: '2025-10-01T00:00:00',
+          title: 'First 100 Days',
+          icon: '✨',
+          message: '💝One hundred days of hamarey hastey hue kheltey hue aur ek dusrey ko karib se jaantey (baharsey lekey andar tk ahm ahm) hue ye dekha ki tum hi toh meri ghar se lekey sbkch ho💝',
+          imageUrl: ''
+        },
+        {
+          id: 'm4',
+          date: '2026-01-01T00:00:00',
+          title: 'First New Year Together (2026)',
+          icon: '🎆',
+          message: '💝Stepping into 2026 hand in hand fir dekhtey dekhtey hamnei ek saath ek nayi saal bhi welcome kia saathmei boht pyaarse💝',
+          imageUrl: ''
+        },
+        {
+          id: 'm5',
+          date: '2026-06-23T00:00:00',
+          title: '1 Year Anniversary',
+          icon: '🌸',
+          message: '💝Aur fir finally hamari iss rishtey ko ek saal hogya hamnei apni pehli anniversary manaya apni life partner bankey kaash saamney se manaya hota toh aur sukoon milta💝',
+          imageUrl: ''
+        },
+        {
+          id: 'm6',
+          date: '2026-10-15T00:00:00',
+          title: 'Autumn Memories',
+          icon: '🍂',
+          message: '💝Golden evenings, cozy talks, thodey boht jhagdey aur meri bandi ki gussa 24/7 aur fir last mei hamei ek dusrey ke paas aakey woh pyaari baatei aur dher saara pyaar dena aur lena💝',
+          imageUrl: ''
+        },
+        {
+          id: 'm7',
+          date: '2027-01-01T00:00:00',
+          title: 'New Year 2027',
+          icon: '🥂',
+          message: '💝Welcome to 2027, meriiii babbuuu aur hamari family ko iss saal i hope ki meri heartbeatuuu ke saarey wishes ekdm mast trikey se purey ho aur dher saari khusiyaa miley aur tbiyet ekdm acchi rhey hmesha💝',
+          imageUrl: ''
+        },
+        {
+          id: 'm8',
+          date: '2027-06-23T00:00:00',
+          title: '2nd Anniversary Time Capsule',
+          icon: '💫',
+          message: '💝2 SAAAAAAAAAL hogye apni rishtey ko hayeeeee aisey hi pure 7 janm tk jaani hai saathmei ekdusrey ki life partner bankey💝',
+          imageUrl: ''
+        }
+      ],
+
+      /* ---------------- 5. SWEET LOVE NOTES (POP-UPS) ---------------- */
+      // Shown randomly when she taps Water or Love
+      loveNotes: [
+        'Aapney toh gila gila kardia uprsey lekey nichey tk👅💦',
+        'Apni garam garam susu se iss tree ki roots majbut kardo👅💦',
+        'Our roots grow deeper with every laugh ✨',
+        'Thank you for always being there my babbuu💖',
+        'Your smile and blushhh>>>>>>>>>🦋',
+        'No matter the season, I choose you every day💝',
+        'Tumharey saath har ek moment magical lagta hai✨',
+        'Meri heart mei toh ekdm special ghar mil chuka hai tumharey liye🏡',
+        'Here is to a thousand more sunsets together 🌅',
+        'You are my favvvvv starrrr sweetieeeee🌟',
+        'Hamari rishtey aur strong ban gayi hai🌱'
+      ],
+
+      /* ---------------- 6. FIREFLY MINI-GAME SECRET PROMISE ---------------- */
+      secretPromiseBadge: 'Secret Promise Unlocked',
+      secretPromiseTitle: 'My Promise For 2027',
+      secretPromise:
+        "You caught all the starlight wishes Babbyyy! ✨\n\nHere is my secret New Year 2027 promise to you meriii rasmalaiiiiii💌: Chahey jo bhi situation aajaye mai hmesha apni babbu ke paas uskey saath rhunga, apney se pehley apni babbuu ki sununga smjhunga, bohtttt pyaar dunga aur haaaaa thodaaaaaaa gussu gussu bhi dilaunga akhir boht maza aata apni bandi ko aisey pareshaan karney aur chidaney meiiiiiiii🤭",
+
+      /* ---------------- 7. FIREWORKS, WISHES, RITUAL & TIMELAPSE ---------------- */
+      fireworks: {
+        heading: '💝Happy New Year 2027 My Loveeee💝',
+        subheadingPrefix: 'Hamari Rishta aisey hi puri trh se lit up rhey hmesha ke liye✨,',
+        toast: 'Happy New Year 2027! 🎆'
+      },
+      wishModal: {
+        title: 'Sky Wish Lanterns',
+        subtitle: 'Write a wish for us in 2027 and forever, Your glowing lantern will drift across our shared night sky aur ye ham dono ko lifetime tk dikhega isliye jitni wishes hai likh daaloooo meri bacchiii ham saari wishes puri karengey saathmei💌',
+        wishPlaceholder: 'I wish for us...'
+      },
+      ritual: {
+        step1Title: 'Prepare the Soil',
+        step1Desc: 'Swipe back and forth across the glowing soil patch below—or tap it—to soften the earth.',
+        step2Title: 'Plant Our Heart-Seed',
+        step2Desc: 'Drag the glowing golden heart-seed into the soft soil below, or tap the button.',
+        step3Title: 'Awaken with Water & Sunlight',
+        step3Desc: 'Press and hold Water, then press and hold Sunlight to awaken our very first sprout!'
+      },
+      timelapseSeasons: {
+        summer: 'Summer Rain — The first roots take hold',
+        autumn: 'Golden Autumn — Growing deeper together',
+        winter: 'Winter Starlight — Warmth in every season',
+        spring: 'Spring Blossoms — Blooming into Today'
+      }
+    };
+  </script>
+  <!-- =========================================================================
+       🛑 STOP EDITING HERE — EVERYTHING BELOW IS THE WEBSITE CODE
+       ========================================================================= -->
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, Dancing Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            script: ['"Dancing Script"', 'cursive'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%;
+      overflow: hidden; background: #070b1a; color: #fff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      user-select: none; -webkit-user-select: none;
+    }
+
+    #sceneCanvas {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      display: block; touch-action: none; z-index: 1;
+    }
+
+    /* Glassmorphism & Parchment */
+    .glass {
+      background: rgba(13, 18, 36, 0.5);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+    }
+    .glass-modal {
+      background: linear-gradient(145deg, rgba(20, 24, 46, 0.9), rgba(40, 22, 48, 0.88));
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 224, 232, 0.25);
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+    .parchment {
+      background: linear-gradient(160deg, #fdf6e9 0%, #f7ebd4 55%, #efe0c2 100%);
+      color: #3a2920;
+      border: 1px solid rgba(168, 128, 76, 0.35);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55), inset 0 0 40px rgba(196, 152, 92, 0.22);
+    }
+
+    /* Animations */
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-8px); }
+      40% { transform: translateX(8px); }
+      60% { transform: translateX(-6px); }
+      80% { transform: translateX(6px); }
+    }
+    .animate-shake { animation: shake 0.42s ease-in-out; }
+
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 18px rgba(245, 208, 138, 0.45), 0 0 36px rgba(249, 198, 208, 0.25); }
+      50% { box-shadow: 0 0 30px rgba(245, 208, 138, 0.85), 0 0 56px rgba(249, 198, 208, 0.5); }
+    }
+    .glow-btn { animation: pulseGlow 2.8s ease-in-out infinite; }
+
+    /* Modal Transitions */
+    .modal-backdrop {
+      opacity: 0; pointer-events: none; transition: opacity 0.35s ease;
+    }
+    .modal-backdrop.open {
+      opacity: 1; pointer-events: auto;
+    }
+    .modal-card {
+      transform: translateY(18px) scale(0.96);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .modal-backdrop.open .modal-card {
+      transform: translateY(0) scale(1);
+    }
+
+    /* Gate Parting Effect */
+    #gateOverlay {
+      transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #gateOverlay.unlocked {
+      opacity: 0; pointer-events: none; transform: scale(1.06);
+    }
+
+    /* Custom Range Slider for Time Machine */
+    input[type="range"].time-slider {
+      -webkit-appearance: none; appearance: none;
+      width: 100%; height: 6px; border-radius: 99px;
+      background: linear-gradient(90deg, #f9b4c4, #f5d08a, #93c5fd);
+      outline: none;
+    }
+    input[type="range"].time-slider::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none;
+      width: 20px; height: 20px; border-radius: 50%;
+      background: #fff8e7; border: 2px solid #f5d08a;
+      box-shadow: 0 0 12px rgba(245, 208, 138, 0.9);
+      cursor: pointer;
+    }
+
+    /* Toast */
+    #toast {
+      transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      opacity: 0; transform: translate(-50%, 14px); pointer-events: none;
+    }
+    #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    .custom-scroll::-webkit-scrollbar { width: 4px; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); border-radius: 99px; }
+  </style>
+</head>
+<body>
+
+  <!-- Fullscreen 60fps Interactive Canvas -->
+  <canvas id="sceneCanvas"></canvas>
+
+  <!-- ==================== CHAPTER 1: SECRET GARDEN GATE (PASSCODE LOCK) ==================== -->
+  <section id="gateOverlay" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-md">
+    <div id="gateCard" class="glass-modal rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center relative">
+      <div class="text-3xl mb-2">🌙</div>
+      <p id="gateEyebrow" class="text-[11px] uppercase tracking-[0.28em] text-amber-200/80 mb-1">Secret Garden Gate</p>
+      <h1 id="gateTitle" class="font-serif text-3xl font-semibold text-white mb-1">Our Forever Tree</h1>
+      <p id="gateSubtitle" class="font-script text-xl text-rose-200/90 mb-5">New Year 2027 Edition</p>
+
+      <!-- 4 Animated Heart Dots -->
+      <div id="pinDots" class="flex items-center justify-center gap-4 mb-5">
+        <span class="pin-dot text-2xl transition-all duration-200 text-white/25 scale-90">♡</span>
+        <span class="pin-dot text-2xl transition-all duration-200 text-white/25 scale-90">♡</span>
+        <span class="pin-dot text-2xl transition-all duration-200 text-white/25 scale-90">♡</span>
+        <span class="pin-dot text-2xl transition-all duration-200 text-white/25 scale-90">♡</span>
+      </div>
+
+      <!-- Tactile Keypad -->
+      <div class="grid grid-cols-3 gap-2.5 max-w-[240px] mx-auto mb-4">
+        <button data-key="1" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">1</button>
+        <button data-key="2" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">2</button>
+        <button data-key="3" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">3</button>
+        <button data-key="4" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">4</button>
+        <button data-key="5" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">5</button>
+        <button data-key="6" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">6</button>
+        <button data-key="7" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">7</button>
+        <button data-key="8" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">8</button>
+        <button data-key="9" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">9</button>
+        <button id="pinHintBtn" class="h-12 rounded-2xl bg-amber-200/10 hover:bg-amber-200/20 text-amber-200 text-xs font-medium transition-all">Hint</button>
+        <button data-key="0" class="pin-key h-12 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-95 text-lg font-medium transition-all">0</button>
+        <button id="pinDelBtn" class="h-12 rounded-2xl bg-white/5 hover:bg-white/15 text-white/75 text-sm font-medium transition-all">⌫</button>
+      </div>
+
+      <p id="pinHintText" class="text-xs text-amber-200/90 min-h-[18px] transition-opacity opacity-0"></p>
+    </div>
+  </section>
+
+  <!-- ==================== TOP HUD (TITLE, LIVE AGE, MEMORIES, SOUND, RESET) ==================== -->
+  <header id="topHud" class="fixed top-0 left-0 right-0 z-20 p-3 sm:p-4 flex items-start justify-between gap-2 pointer-events-none opacity-0 transition-opacity duration-700">
+    <!-- Left: Live Age Counter & Progress -->
+    <div class="glass rounded-2xl px-3.5 py-2 sm:px-4 sm:py-2.5 pointer-events-auto max-w-[74vw] sm:max-w-md">
+      <div class="flex items-center gap-2 flex-wrap">
+        <span class="font-serif italic text-base sm:text-lg text-amber-100" id="hudTitle">Our Forever Tree</span>
+        <span id="stageBadge" class="text-[10px] uppercase tracking-widest px-2 py-0.5 rounded-full bg-rose-300/20 text-rose-100 border border-rose-200/25">Blooming Sanctuary</span>
+      </div>
+      <div id="liveTimer" class="flex items-baseline gap-2 sm:gap-2.5 text-white mt-0.5 flex-wrap"></div>
+      <div class="flex items-center gap-2.5 mt-1 text-[11px] text-white/65">
+        <span id="memoriesProgress">Memories: 0/7</span>
+        <span>•</span>
+        <span id="modeIndicator" class="text-amber-200/90">Live Now</span>
+      </div>
+    </div>
+
+    <!-- Right: Reset & Replay -->
+    <div class="flex items-center gap-1.5 pointer-events-auto">
+      <button id="replayTimelapseBtn" class="glass w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center text-sm hover:bg-white/15 transition-all" title="Replay Seasonal Growth">
+        ⏳
+      </button>
+      <button id="resetRitualBtn" class="glass px-2.5 h-9 sm:h-10 rounded-full text-[11px] text-white/70 hover:text-white hover:bg-white/15 transition-all" title="Reset Planting Ritual">
+        Reset
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== CHAPTER 2: 3-STEP PLANTING RITUAL UI ==================== -->
+  <section id="ritualPanel" class="hidden fixed inset-x-0 top-16 sm:top-20 z-20 flex flex-col items-center px-4 pointer-events-none opacity-0 transition-all duration-700">
+    <div class="glass-modal rounded-3xl p-5 sm:p-6 max-w-md w-full text-center pointer-events-auto">
+      <div class="flex items-center justify-center gap-2 mb-2">
+        <span id="stepDot1" class="w-2.5 h-2.5 rounded-full bg-amber-300"></span>
+        <span class="w-6 h-0.5 bg-white/20"></span>
+        <span id="stepDot2" class="w-2.5 h-2.5 rounded-full bg-white/25"></span>
+        <span class="w-6 h-0.5 bg-white/20"></span>
+        <span id="stepDot3" class="w-2.5 h-2.5 rounded-full bg-white/25"></span>
+      </div>
+      <p id="ritualStepLabel" class="text-[11px] uppercase tracking-[0.25em] text-amber-200/85 mb-1">Step 1 of 3</p>
+      <h2 id="ritualTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-white mb-1.5">Prepare the Soil</h2>
+      <p id="ritualDesc" class="text-xs sm:text-sm text-white/80 leading-relaxed mb-4">
+        Swipe back and forth across the glowing soil patch below—or tap it—to soften the earth for our seed.
+      </p>
+
+      <!-- Progress Bar for Step 1 & Step 3 -->
+      <div id="ritualProgressWrap" class="w-full h-2 rounded-full bg-white/10 overflow-hidden mb-3">
+        <div id="ritualProgressBar" class="h-full w-0 bg-gradient-to-r from-amber-300 via-rose-300 to-amber-200 transition-all duration-150"></div>
+      </div>
+
+      <!-- Action Buttons for Step 2 (Tap fallback) & Step 3 (Hold Water / Hold Sun) -->
+      <div id="ritualControls" class="flex items-center justify-center gap-3">
+        <button id="step2PlantBtn" class="hidden glow-btn px-6 py-2.5 rounded-full bg-gradient-to-r from-amber-200 via-rose-200 to-amber-200 text-slate-900 font-semibold text-xs sm:text-sm active:scale-95 transition-transform">
+          ✦ Tap to Plant Seed ✦
+        </button>
+        <button id="holdWaterBtn" class="hidden px-5 py-2.5 rounded-full bg-sky-400/25 border border-sky-300/40 text-sky-100 font-medium text-xs sm:text-sm active:scale-95 transition-all select-none">
+          💧 Hold to Water
+        </button>
+        <button id="holdSunBtn" class="hidden px-5 py-2.5 rounded-full bg-amber-300/25 border border-amber-200/45 text-amber-100 font-medium text-xs sm:text-sm active:scale-95 transition-all select-none">
+          ☀️ Hold for Sunlight
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 3: CINEMATIC TIME-LAPSE SUBTITLE BANNER ==================== -->
+  <div id="timelapseBanner" class="fixed top-24 sm:top-28 left-1/2 -translate-x-1/2 z-20 glass-modal rounded-full px-6 py-2.5 text-center pointer-events-none opacity-0 transition-opacity duration-500 whitespace-nowrap">
+    <p id="tlDate" class="text-xs uppercase tracking-[0.22em] text-amber-200 font-semibold">June 23, 2025</p>
+    <p id="tlSubtitle" class="font-serif italic text-base sm:text-lg text-white">Summer Rain — The first roots take hold</p>
+  </div>
+
+  <!-- ==================== CHAPTER 5: FIREFLY MINI-GAME HUD ==================== -->
+  <div id="gameHud" class="fixed top-20 sm:top-24 left-1/2 -translate-x-1/2 z-30 glass-modal rounded-2xl px-5 py-3 flex items-center gap-4 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="text-center">
+      <p class="text-[10px] uppercase tracking-widest text-amber-200/80">Wishes Caught</p>
+      <p id="gameScore" class="font-serif text-2xl font-bold text-white">0 / 12</p>
+    </div>
+    <div class="w-px h-8 bg-white/15"></div>
+    <div class="text-center">
+      <p class="text-[10px] uppercase tracking-widest text-rose-200/80">Time Left</p>
+      <p id="gameTimer" class="font-serif text-2xl font-bold text-amber-200">25s</p>
+    </div>
+    <button id="stopGameBtn" class="ml-2 px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-xs text-white/80">Exit</button>
+  </div>
+
+  <!-- ==================== CHAPTER 6: HAPPY NEW YEAR 2027 STARLIGHT BANNER ==================== -->
+  <div id="nyBanner" class="fixed top-24 md:top-5 inset-x-0 z-20 flex flex-col items-center pointer-events-none opacity-0 transition-opacity duration-1000 px-4 text-center">
+    <div class="inline-flex flex-col items-center px-6 py-2.5 rounded-3xl bg-slate-950/65 backdrop-blur-md border border-amber-200/20 shadow-[0_12px_36px_rgba(0,0,0,0.65)]">
+      <p id="nyHeading" class="font-script text-4xl sm:text-5xl text-amber-100 drop-shadow-[0_2px_14px_rgba(0,0,0,0.9)]">Happy New Year 2027</p>
+      <p class="font-serif italic text-base sm:text-xl text-rose-50 mt-1 drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)]"><span id="nySubheadingPrefix">May our tree bloom forever,</span> <span id="nyHerName">My Love</span> ✨</p>
+    </div>
+  </div>
+
+  <!-- ==================== CHAPTER 4: TIME MACHINE DRAWER ==================== -->
+  <div id="timeMachineDrawer" class="fixed bottom-20 sm:bottom-24 left-1/2 -translate-x-1/2 z-30 glass-modal rounded-3xl p-4 sm:p-5 w-[92vw] max-w-md opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
+    <div class="flex items-center justify-between mb-2">
+      <div>
+        <p class="text-[10px] uppercase tracking-[0.2em] text-amber-200/80">Time Machine</p>
+        <p id="tmDateLabel" class="font-serif text-lg sm:text-xl text-white font-semibold">Today</p>
+      </div>
+      <button id="returnLiveBtn" class="px-3 py-1.5 rounded-full bg-amber-300/20 border border-amber-200/40 text-amber-100 text-xs font-medium hover:bg-amber-300/30 transition-all">
+        ✦ Live Now
+      </button>
+    </div>
+    <input id="timeSlider" type="range" min="0" max="1835" value="552" class="time-slider my-2" />
+    <div class="flex justify-between text-[10px] text-white/60">
+      <span>Jun 23, 2025</span>
+      <span>Today</span>
+      <span>Eternity</span>
+    </div>
+  </div>
+
+  <!-- ==================== BOTTOM ACTION DOCK ==================== -->
+  <nav id="actionDock" class="fixed bottom-3 sm:bottom-5 left-1/2 -translate-x-1/2 z-20 glass rounded-full px-2 py-1.5 sm:px-3 sm:py-2 flex items-center gap-1 sm:gap-1.5 opacity-0 translate-y-6 pointer-events-none transition-all duration-700 max-w-[96vw] overflow-x-auto">
+    <button id="dockWaterBtn" class="dock-btn flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full hover:bg-white/15 text-white/90 text-[10px] sm:text-xs font-medium transition-all active:scale-95 shrink-0">
+      <span class="text-sm">💧</span><span>Water</span>
+    </button>
+    <button id="dockLoveBtn" class="dock-btn flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full hover:bg-white/15 text-white/90 text-[10px] sm:text-xs font-medium transition-all active:scale-95 shrink-0">
+      <span class="text-sm">💖</span><span>Love</span>
+    </button>
+    <button id="dockSunBtn" class="dock-btn flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full hover:bg-white/15 text-white/90 text-[10px] sm:text-xs font-medium transition-all active:scale-95 shrink-0">
+      <span class="text-sm">☀️</span><span>Sun</span>
+    </button>
+    <button id="dockCarveBtn" class="dock-btn flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full hover:bg-white/15 text-white/90 text-[10px] sm:text-xs font-medium transition-all active:scale-95 shrink-0">
+      <span class="text-sm">🪵</span><span>Carve</span>
+    </button>
+    <button id="dockTimeBtn" class="dock-btn flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full hover:bg-white/15 text-white/90 text-[10px] sm:text-xs font-medium transition-all active:scale-95 shrink-0">
+      <span class="text-sm">🕰️</span><span>Time</span>
+    </button>
+    <button id="dockWishBtn" class="dock-btn relative flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full hover:bg-white/15 text-white/90 text-[10px] sm:text-xs font-medium transition-all active:scale-95 shrink-0">
+      <span class="text-sm">🏮</span><span>Wish</span>
+      <span id="wishCountBadge" class="hidden ml-0.5 px-1.5 py-0.5 rounded-full bg-amber-300/25 text-amber-200 text-[9px] font-semibold leading-none">0</span>
+    </button>
+    <button id="dockGameBtn" class="dock-btn flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full hover:bg-white/15 text-white/90 text-[10px] sm:text-xs font-medium transition-all active:scale-95 shrink-0">
+      <span class="text-sm">✨</span><span>Fireflies</span>
+    </button>
+    <button id="dockLetterBtn" class="dock-btn flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-3 py-1.5 rounded-full bg-gradient-to-r from-rose-400/30 to-amber-300/30 border border-rose-200/35 text-amber-100 text-[10px] sm:text-xs font-semibold transition-all active:scale-95 shrink-0">
+      <span class="text-sm">💌</span><span id="dockLetterLabel">2027 Letter</span>
+    </button>
+    <button id="dockSkyBtn" class="dock-btn flex flex-col sm:flex-row items-center gap-0.5 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full hover:bg-white/15 text-white/90 text-[10px] sm:text-xs font-medium transition-all active:scale-95 shrink-0">
+      <span class="text-sm">🌌</span><span id="skyBtnLabel">Auto</span>
+    </button>
+  </nav>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-20 sm:bottom-24 left-1/2 z-40 glass-modal px-5 py-2.5 rounded-full text-xs sm:text-sm text-amber-100 font-medium tracking-wide whitespace-nowrap max-w-[90vw] truncate">
+    Welcome to Our Forever Tree ✨
+  </div>
+
+  <!-- ==================== GENERAL MEMORY / PROMISE MODAL ==================== -->
+  <div id="infoModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/55 backdrop-blur-sm">
+    <div class="modal-card glass-modal rounded-3xl p-6 sm:p-8 max-w-md w-full relative text-center max-h-[86vh] overflow-y-auto custom-scroll">
+      <button id="closeInfoModal" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white/80">✕</button>
+      <div id="modalIcon" class="text-4xl mb-2">🌸</div>
+      <p id="modalDate" class="text-xs uppercase tracking-[0.22em] text-amber-200/85 mb-1"></p>
+      <h2 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-white mb-3"></h2>
+      <img id="modalImg" src="" alt="Memory" class="hidden w-full h-44 object-cover rounded-2xl mb-4 border border-white/15" onerror="this.classList.add('hidden')" />
+      <p id="modalBody" class="text-sm sm:text-base text-white/85 leading-relaxed whitespace-pre-line mb-5"></p>
+      <p id="modalFooter" class="font-script text-xl text-rose-200/90"></p>
+    </div>
+  </div>
+
+  <!-- ==================== SKY WISH LANTERN COMPOSER MODAL ==================== -->
+  <div id="wishModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/55 backdrop-blur-sm">
+    <div class="modal-card glass-modal rounded-3xl p-6 sm:p-7 max-w-md w-full relative text-center max-h-[88vh] flex flex-col">
+      <button id="closeWishModal" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white/80">✕</button>
+      <div class="text-3xl mb-1.5">🏮</div>
+      <h2 id="wishModalTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-white mb-1">Sky Wish Lanterns</h2>
+
+      <!-- Live Sync Status Pill -->
+      <div class="flex justify-center mb-3">
+        <div id="syncStatusPill" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] text-white/85">
+          <span id="syncStatusDot" class="w-2 h-2 rounded-full bg-amber-300 animate-pulse"></span>
+          <span id="syncStatusText">Checking sync...</span>
+        </div>
+      </div>
+
+      <p id="wishModalSubtitle" class="text-xs text-white/75 mb-3">Write a wish for us in 2027. Your glowing lantern will drift across our shared night sky.</p>
+
+      <input id="wishAuthorInput" type="text" maxlength="32" placeholder="From (optional, defaults to My Love)" class="w-full rounded-2xl bg-white/10 border border-white/20 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-white/45 focus:outline-none focus:border-amber-200/60 mb-2.5" />
+      <textarea id="wishInput" rows="2" maxlength="160" placeholder="I wish for us in 2027..." class="w-full rounded-2xl bg-white/10 border border-white/20 p-3 text-xs sm:text-sm text-white placeholder-white/45 focus:outline-none focus:border-amber-200/60 mb-3 resize-none"></textarea>
+
+      <button id="releaseWishBtn" class="glow-btn w-full py-2.5 rounded-full bg-gradient-to-r from-amber-200 via-rose-200 to-amber-200 text-slate-900 font-semibold text-xs sm:text-sm active:scale-95 transition-transform mb-4">
+        ✦ Release Lantern into the Sky ✦
+      </button>
+
+      <!-- Scrollable Lantern Archive -->
+      <div class="text-left border-t border-white/15 pt-3 flex-1 min-h-0 flex flex-col">
+        <p class="text-[10px] uppercase tracking-[0.2em] text-amber-200/80 mb-2">Lantern Archive</p>
+        <div id="wishArchiveList" class="space-y-2 overflow-y-auto custom-scroll pr-1 max-h-40">
+          <p class="text-xs text-white/50 italic text-center py-3">No wishes released yet. Be the first! ✨</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CHAPTER 6: WAX-SEALED NEW YEAR 2027 LETTER MODAL ==================== -->
+  <div id="letterModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/65 backdrop-blur-md">
+    <div class="modal-card max-w-lg w-full relative">
+      <button id="closeLetterModal" class="absolute -top-3 -right-2 z-20 w-9 h-9 rounded-full glass flex items-center justify-center text-white hover:bg-white/20">✕</button>
+
+      <!-- Sealed Envelope View -->
+      <div id="envelopeView" class="parchment rounded-3xl p-8 sm:p-10 text-center relative overflow-hidden">
+        <p id="letterSealedEyebrow" class="text-xs uppercase tracking-[0.28em] text-amber-800/70 mb-2">Sealed For You</p>
+        <h2 id="letterEnvelopeTitle" class="font-serif text-3xl sm:text-4xl font-semibold text-stone-800 mb-2">New Year 2027 Letter</h2>
+        <p id="nyCountdownBadge" class="inline-block text-xs px-3 py-1 rounded-full bg-amber-900/10 text-amber-900 font-medium mb-6"></p>
+
+        <div class="my-4 flex justify-center">
+          <button id="waxSealBtn" class="w-24 h-24 rounded-full bg-gradient-to-br from-rose-700 via-red-800 to-rose-950 border-4 border-rose-600/40 shadow-[0_10px_28px_rgba(136,19,55,0.55)] flex flex-col items-center justify-center text-amber-100 hover:scale-105 active:scale-95 transition-transform cursor-pointer">
+            <span class="text-3xl leading-none">❤</span>
+            <span class="text-[9px] uppercase tracking-widest mt-1 opacity-90">Tap to Open</span>
+          </button>
+        </div>
+        <p id="letterSealHint" class="font-script text-xl text-stone-700 mt-4">Tap the crimson wax seal to break it open</p>
+      </div>
+
+      <!-- Opened Multi-Page Letter View -->
+      <div id="openedLetterView" class="hidden parchment rounded-3xl p-6 sm:p-9 relative max-h-[84vh] overflow-y-auto custom-scroll">
+        <div class="flex items-center justify-between mb-3">
+          <span id="letterPageBadge" class="text-[11px] uppercase tracking-[0.22em] text-amber-900/70 font-semibold">Page 1 of 3</span>
+          <span id="letterCountdownSmall" class="text-[11px] text-rose-800 font-medium"></span>
+        </div>
+
+        <h2 id="letterHeading" class="font-serif text-2xl sm:text-3xl font-semibold text-stone-800 mb-4"></h2>
+        <div id="letterContent" class="font-serif text-base sm:text-lg text-stone-700 leading-relaxed whitespace-pre-line mb-6"></div>
+        <p id="letterSign" class="font-script text-2xl text-rose-900 text-right mb-6"></p>
+
+        <!-- Page Navigation & Fireworks Finale Button -->
+        <div class="flex items-center justify-between gap-2 pt-3 border-t border-amber-900/15">
+          <button id="prevPageBtn" class="px-4 py-2 rounded-full bg-amber-900/10 hover:bg-amber-900/20 text-stone-800 text-xs sm:text-sm font-medium transition-all">← Prev</button>
+
+          <div id="letterDots" class="flex items-center gap-1.5"></div>
+
+          <button id="nextPageBtn" class="px-4 py-2 rounded-full bg-stone-800 hover:bg-stone-900 text-amber-50 text-xs sm:text-sm font-medium transition-all">Next →</button>
+          <button id="fireworksBtn" class="hidden glow-btn px-4 py-2 rounded-full bg-gradient-to-r from-rose-700 to-amber-600 text-white text-xs sm:text-sm font-semibold transition-transform active:scale-95">
+            🎆 Celebrate with Fireworks
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN APPLICATION SCRIPT ==================== -->
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+    import { getFirestore, collection, addDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+    import { getAuth, signInAnonymously, signInWithCustomToken } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+
+    /* =========================================================================
+       0. FIREBASE CLOUD SYNC CONFIG — PASTE YOUR KEYS FOR LIVE MULTI-DEVICE SYNC
+       ========================================================================= */
+    const FIREBASE_CONFIG = {
+      apiKey: 'AIzaSyDgXGPLQbsxSZcsboaCAHnAGXDMgzas7Jo',
+      authDomain: 'our-forever-tree.firebaseapp.com',
+      projectId: 'our-forever-tree',
+      storageBucket: 'our-forever-tree.firebasestorage.app',
+      messagingSenderId: '149020144420',
+      appId: '1:149020144420:web:137bead5242c1eb11779b1'
+    };
+
+    /* =========================================================================
+       1. LOAD YOUR PERSONALIZED TEXT FROM THE TOP OF THIS FILE (window.CONFIG)
+       ========================================================================= */
+    const CONFIG = window.CONFIG;
+
+    /* =========================================================================
+       2. STORAGE KEYS, DETERMINISTIC PRNG & STATE
+       ========================================================================= */
+    const KEYS = {
+      PLANTED: 'ft2027_planted',
+      CARVED: 'ft2027_carved',
+      DISCOVERED: 'ft2027_discovered',
+      WISHES: 'foreverTree_wishes_v1',
+      PROMISE: 'ft2027_promise'
+    };
+
+    const LANTERN_COLORS = [
+      { core: 'rgba(255,220,140,0.95)', glow: 'rgba(255,160,100,0.38)', body: '#ffdf9e' }, // Warm Amber
+      { core: 'rgba(255,198,214,0.95)', glow: 'rgba(249,150,180,0.38)', body: '#ffd1dc' }, // Rose Gold
+      { core: 'rgba(255,240,175,0.95)', glow: 'rgba(245,208,138,0.38)', body: '#fff0b3' }  // Soft Gold
+    ];
+
+    const START_MS = new Date(CONFIG.startDate).getTime();
+    const NY_MS = new Date(CONFIG.newYearTarget).getTime();
+    const DAY_MS = 86400000;
+
+    function mulberry32(seed) {
+      let a = seed >>> 0;
+      return function () {
+        a |= 0;
+        a = (a + 0x6D2B79F5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function loadJSON(key, fallback) {
+      try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
+    }
+
+    const state = {
+      chapter: 1, // 1: Gate, 2: Ritual, 3: Timelapse, 4: Sanctuary
+      planted: localStorage.getItem(KEYS.PLANTED) === 'true',
+      carved: false,
+      discoveredIds: new Set(loadJSON(KEYS.DISCOVERED, [])),
+      wishes: loadJSON(KEYS.WISHES, []),
+      promiseUnlocked: localStorage.getItem(KEYS.PROMISE) === 'true',
+
+      skyMode: 'auto', // auto | night | sunset | dawn
+      width: window.innerWidth,
+      height: window.innerHeight,
+      dpr: Math.min(window.devicePixelRatio || 1, 2),
+      time: 0,
+      windGust: 0,
+      auraBoost: 0,
+
+      // Ritual state (Chapter 2)
+      ritualStep: 1, // 1: Soil, 2: Seed, 3: Water & Sun
+      soilProgress: 0,
+      waterProgress: 0,
+      sunProgress: 0,
+      holdingWater: false,
+      holdingSun: false,
+      seed: { x: 0, y: 0, dragging: false, falling: false, vy: 0 },
+      pebbles: [],
+
+      // Timelapse (Chapter 3)
+      timelapse: { active: false, startTime: 0, duration: 8000 },
+
+      // Time Machine (Chapter 4)
+      timeMachine: { active: false, customMs: Date.now(), isEternity: false },
+
+      // Firefly Mini-Game (Chapter 5)
+      game: { active: false, score: 0, target: 12, timeLeft: 25, entities: [], lastTick: 0 },
+
+      // Fireworks Finale (Chapter 6)
+      fireworks: { active: false, endTime: 0, rockets: [], bursts: [] },
+
+      // Tree & Sky Entities
+      branches: [],
+      blossoms: [],
+      orbs: [],
+      stars: [],
+      shootingStars: [],
+      clouds: [],
+      fireflies: [],
+      petals: [],
+      sparkles: [],
+      waterDrops: [],
+      hearts: [],
+      dirtParticles: [],
+      skyLanterns: []
+    };
+
+    /* =========================================================================
+       3. DETERMINISTIC TREE GENERATOR & GROWTH MATH
+       ========================================================================= */
+    function getElapsedDays(ms) {
+      return Math.max(0, (ms - START_MS) / DAY_MS);
+    }
+
+    function computeGrowthFactor(days) {
+      if (days <= 0) return 0;
+      const base = 1 - Math.exp(-days / 215);
+      const futureBonus = Math.min(0.18, Math.log1p(Math.max(0, days - 365) / 365) * 0.09);
+      return Math.min(1.16, base + futureBonus);
+    }
+
+    function getGroundY() {
+      return state.height * 0.84;
+    }
+
+    function getTreeScale() {
+      return Math.min(state.width / 460, state.height / 560, 1.32);
+    }
+
+    function getStageName(totalDays) {
+      if (totalDays < 14) return 'Tender Sprout';
+      if (totalDays < 60) return 'Young Sapling';
+      if (totalDays < 180) return 'Growing Canopy';
+      if (totalDays < 365) return 'Blossoming Tree';
+      if (totalDays < 730) return 'Blooming Sanctuary';
+      return 'Eternal Forever Tree';
+    }
+
+    function generateTreeSkeleton() {
+      state.branches = [];
+      state.blossoms = [];
+      state.orbs = [];
+
+      const rand = mulberry32(20250623);
+      const maxDepth = 5;
+      const blossomColors = ['#ffd1dc', '#f9b4c4', '#ffe4ec', '#f5d08a', '#fff0f5'];
+      const orbCandidates = [];
+
+      function growBranch(x, y, len, angle, thickness, depth) {
+        const endX = x + Math.cos(angle) * len;
+        const endY = y + Math.sin(angle) * len;
+        const bend = (rand() - 0.5) * len * 0.28;
+        const ctrlX = (x + endX) * 0.5 + Math.cos(angle + Math.PI / 2) * bend;
+        const ctrlY = (y + endY) * 0.5 + Math.sin(angle + Math.PI / 2) * bend;
+
+        const startT = (depth / (maxDepth + 1)) * 0.92;
+        const endT = ((depth + 1) / (maxDepth + 1)) * 0.92;
+
+        const branch = {
+          x, y, ctrlX, ctrlY, endX, endY,
+          thickness, depth, startT, endT,
+          swayPhase: rand() * Math.PI * 2,
+          swayAmp: 0.04 + depth * 0.045
+        };
+        state.branches.push(branch);
+
+        if (depth >= 3) {
+          orbCandidates.push(branch);
+          const count = depth === maxDepth ? 10 : 5;
+          for (let i = 0; i < count; i++) {
+            const r = 6 + rand() * 24;
+            const a = rand() * Math.PI * 2;
+            state.blossoms.push({
+              x: endX + Math.cos(a) * r,
+              y: endY + Math.sin(a) * r * 0.85,
+              size: 3.5 + rand() * 5.2,
+              color: blossomColors[Math.floor(rand() * blossomColors.length)],
+              alpha: 0.65 + rand() * 0.32,
+              threshold: endT,
+              phase: rand() * Math.PI * 2
+            });
+          }
+        }
+
+        if (depth >= maxDepth) return;
+
+        const children = depth === 0 ? 3 : 2;
+        for (let i = 0; i < children; i++) {
+          const spread = depth === 0 ? 0.42 : 0.46;
+          const offset = children === 3
+            ? (i - 1) * spread + (rand() - 0.5) * 0.14
+            : (i === 0 ? -1 : 1) * (0.28 + rand() * 0.24);
+          const nextAngle = angle + offset;
+          const nextLen = len * (0.68 + rand() * 0.12);
+          growBranch(endX, endY, nextLen, nextAngle, thickness * 0.66, depth + 1);
+        }
+      }
+
+      growBranch(0, 0, 96, -Math.PI / 2, 16, 0);
+
+      // Distribute milestone orbs evenly across the canopy with guaranteed spacing so all are visible
+      const primaryCands = orbCandidates.filter(b => b.depth === 3 || b.depth === 4);
+      const pool = (primaryCands.length >= CONFIG.milestones.length ? primaryCands : orbCandidates)
+        .slice()
+        .sort((a, b) => a.endX - b.endX);
+      const totalM = CONFIG.milestones.length;
+      const chosen = [];
+      for (let i = 0; i < totalM; i++) {
+        const targetIdx = Math.min(pool.length - 1, Math.floor(((i + 0.5) / totalM) * pool.length));
+        let bestBr = null;
+        let bestScore = Infinity;
+        for (let j = 0; j < pool.length; j++) {
+          const cand = pool[j];
+          if (chosen.some(c => c.branch === cand)) continue;
+          const tooClose = chosen.some(c => Math.hypot(cand.endX - c.x, cand.endY - c.y) < 30);
+          const score = Math.abs(j - targetIdx) + (tooClose ? 1000 : 0);
+          if (score < bestScore) {
+            bestScore = score;
+            bestBr = cand;
+          }
+        }
+        const br = bestBr || pool[targetIdx];
+        if (!br) continue;
+        const orb = {
+          milestone: CONFIG.milestones[i],
+          branch: br,
+          x: br.endX,
+          y: br.endY,
+          hangY: 16 + (i % 2) * 8,
+          phase: rand() * Math.PI * 2,
+          sx: 0,
+          sy: 0
+        };
+        chosen.push(orb);
+        state.orbs.push(orb);
+      }
+    }
+
+    /* =========================================================================
+       4. SKY PALETTES, ATMOSPHERE & PARTICLES
+       ========================================================================= */
+    function getActiveSkyMood() {
+      if (state.skyMode !== 'auto') return state.skyMode;
+      const hr = new Date().getHours();
+      if (hr >= 5 && hr < 11) return 'dawn';
+      if (hr >= 11 && hr < 19) return 'sunset';
+      return 'night';
+    }
+
+    function getSkyPalette(mood) {
+      const palettes = {
+        night: {
+          top: '#050816', mid: '#121936', bot: '#281e3f',
+          starA: 0.95, ffA: 0.9,
+          hill1: '#0c1124', hill2: '#080b18', trunk: '#4a3531'
+        },
+        sunset: {
+          top: '#1d183b', mid: '#6e3454', bot: '#d97b66',
+          starA: 0.35, ffA: 0.7,
+          hill1: '#23162b', hill2: '#150d1d', trunk: '#3b2424'
+        },
+        dawn: {
+          top: '#1b264f', mid: '#5c4d7d', bot: '#e8a598',
+          starA: 0.25, ffA: 0.55,
+          hill1: '#23203b', hill2: '#161529', trunk: '#47302d'
+        }
+      };
+      return palettes[mood] || palettes.night;
+    }
+
+    function initAtmosphere() {
+      const rand = mulberry32(20270101);
+      state.stars = Array.from({ length: 110 }, () => ({
+        x: rand(), y: rand() * 0.68,
+        r: 0.6 + rand() * 1.6,
+        speed: 0.8 + rand() * 2.2,
+        phase: rand() * Math.PI * 2
+      }));
+
+      state.clouds = Array.from({ length: 6 }, () => ({
+        x: rand(), y: 0.1 + rand() * 0.32,
+        w: 75 + rand() * 120,
+        speed: 0.00008 + rand() * 0.00014
+      }));
+
+      state.fireflies = Array.from({ length: 28 }, () => ({
+        x: rand(), y: 0.32 + rand() * 0.52,
+        vx: (rand() - 0.5) * 0.0005,
+        vy: (rand() - 0.5) * 0.0004,
+        r: 1.5 + rand() * 2.2,
+        phase: rand() * Math.PI * 2
+      }));
+
+      state.pebbles = Array.from({ length: 12 }, () => ({
+        ox: (rand() - 0.5) * 96,
+        oy: (rand() - 0.5) * 20,
+        r: 2.5 + rand() * 3.5,
+        cleared: false
+      }));
+
+      // Hydrate saved sky wish lanterns (local fallback before cloud sync connects)
+      syncLanternsFromWishes(state.wishes, false);
+    }
+
+    function spawnPetals(x, y, count = 10) {
+      const colors = ['#ffd1dc', '#f9b4c4', '#ffe4ec', '#f5d08a'];
+      for (let i = 0; i < count; i++) {
+        state.petals.push({
+          x: x + (Math.random() - 0.5) * 90,
+          y: y + (Math.random() - 0.5) * 50,
+          vx: (Math.random() - 0.5) * 1.4,
+          vy: 0.75 + Math.random() * 1.25,
+          size: 4 + Math.random() * 3.5,
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.08,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          alpha: 0.95,
+          isHeart: Math.random() < 0.28
+        });
+      }
+    }
+
+    function syncLanternsFromWishes(wishesList, animateNew = true) {
+      const sorted = [...wishesList].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+      state.wishes = sorted;
+
+      // Update Wish Count Badge
+      const badge = document.getElementById('wishCountBadge');
+      if (sorted.length > 0) {
+        badge.textContent = sorted.length;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+
+      // Render Lantern Archive inside Wish Modal
+      const archiveEl = document.getElementById('wishArchiveList');
+      if (sorted.length === 0) {
+        archiveEl.innerHTML = '<p class="text-xs text-white/50 italic text-center py-3">No wishes released yet. Be the first! ✨</p>';
+      } else {
+        archiveEl.innerHTML = sorted.map(w => {
+          const dStr = w.createdAt
+            ? new Date(w.createdAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })
+            : (w.date || '');
+          const safeText = String(w.text || '').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const safeAuthor = String(w.author || CONFIG.herName).replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          return `
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-3">
+              <p class="text-xs sm:text-sm text-white/90 leading-snug mb-1">"${safeText}"</p>
+              <div class="flex items-center justify-between text-[10px] text-amber-200/75">
+                <span>— ${safeAuthor}</span>
+                <span>${dStr}</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Reconcile canvas Sky Wish Lanterns without resetting positions of existing ones
+      const existingById = new Map(state.skyLanterns.map(l => [l.id, l]));
+      state.skyLanterns = sorted.map((w, i) => {
+        const id = w.id || `${w.createdAt}_${i}`;
+        const prev = existingById.get(id);
+        if (prev) return prev;
+        const palette = LANTERN_COLORS[w.colorIdx ?? (i % LANTERN_COLORS.length)];
+        return {
+          id,
+          text: w.text,
+          author: w.author || CONFIG.herName,
+          date: w.createdAt ? new Date(w.createdAt).toLocaleDateString() : (w.date || ''),
+          palette,
+          x: animateNew ? (0.35 + Math.random() * 0.3) : (0.14 + ((i * 0.23) % 0.72)),
+          y: animateNew ? 0.74 : (0.20 + ((i * 0.17) % 0.46)),
+          vy: -0.00018 - Math.random() * 0.00014,
+          phase: Math.random() * Math.PI * 2,
+          sx: 0, sy: 0
+        };
+      });
+    }
+
+    /* =========================================================================
+       5B. SMART FIREBASE FIRESTORE SYNC (VERCEL + PREVIEW SANDBOX + FALLBACK)
+       ========================================================================= */
+    let wishesCollectionRef = null;
+    let isCloudConnected = false;
+
+    function setSyncStatus(mode, message) {
+      const dot = document.getElementById('syncStatusDot');
+      const txt = document.getElementById('syncStatusText');
+      dot.className = 'w-2 h-2 rounded-full';
+      if (mode === 'live') {
+        dot.classList.add('bg-emerald-400');
+      } else if (mode === 'error') {
+        dot.classList.add('bg-rose-400');
+      } else {
+        dot.classList.add('bg-amber-300');
+      }
+      txt.textContent = message;
+    }
+
+    async function initCloudSync() {
+      const hasCustomConfig =
+        FIREBASE_CONFIG.apiKey &&
+        !FIREBASE_CONFIG.apiKey.startsWith('PASTE_YOUR_') &&
+        FIREBASE_CONFIG.projectId &&
+        !FIREBASE_CONFIG.projectId.startsWith('PASTE_YOUR_');
+
+      const hasSandboxConfig = typeof __firebase_config !== 'undefined';
+
+      if (!hasCustomConfig && !hasSandboxConfig) {
+        setSyncStatus('local', 'Local Storage Only (Add Firebase Config to Sync)');
+        return;
+      }
+
+      try {
+        const cfg = hasCustomConfig ? FIREBASE_CONFIG : JSON.parse(__firebase_config);
+        const app = initializeApp(cfg);
+        const db = getFirestore(app);
+
+        if (hasCustomConfig) {
+          wishesCollectionRef = collection(db, 'wishes');
+        } else {
+          const auth = getAuth(app);
+          if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+            await signInWithCustomToken(auth, __initial_auth_token);
+          } else {
+            await signInAnonymously(auth);
+          }
+          const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+          wishesCollectionRef = collection(db, 'artifacts', appId, 'public', 'data', 'wishes');
+        }
+
+        let firstLoad = true;
+        onSnapshot(
+          wishesCollectionRef,
+          (snapshot) => {
+            isCloudConnected = true;
+            setSyncStatus('live', 'Live Cloud Sync Active');
+            const cloudWishes = [];
+            snapshot.forEach(docSnap => {
+              const d = docSnap.data();
+              if (d && d.text) {
+                cloudWishes.push({
+                  id: docSnap.id,
+                  text: d.text,
+                  author: d.author || CONFIG.herName,
+                  createdAt: d.createdAt || Date.now(),
+                  colorIdx: typeof d.colorIdx === 'number' ? d.colorIdx : 0
+                });
+              }
+            });
+            syncLanternsFromWishes(cloudWishes, !firstLoad);
+            firstLoad = false;
+          },
+          (err) => {
+            console.warn('Firestore sync error:', err);
+            isCloudConnected = false;
+            setSyncStatus('error', 'Sync Blocked (Check Firestore Rules)');
+          }
+        );
+      } catch (err) {
+        console.warn('Firebase init fallback:', err);
+        isCloudConnected = false;
+        setSyncStatus('local', 'Local Storage Only (Offline Fallback)');
+      }
+    }
+
+    function spawnSparkles(x, y, count = 28, colorOverride = null) {
+      for (let i = 0; i < count; i++) {
+        const a = Math.random() * Math.PI * 2;
+        const sp = 1 + Math.random() * 4.2;
+        state.sparkles.push({
+          x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 1.2,
+          r: 1.5 + Math.random() * 2.8, alpha: 1, decay: 0.016 + Math.random() * 0.02,
+          color: colorOverride || (Math.random() > 0.4 ? '#f5d08a' : '#ffd1dc')
+        });
+      }
+    }
+
+    function spawnHearts(x, y, count = 14) {
+      for (let i = 0; i < count; i++) {
+        state.hearts.push({
+          x: x + (Math.random() - 0.5) * 120, y: y - Math.random() * 30,
+          vx: (Math.random() - 0.5) * 0.8, vy: -1.1 - Math.random() * 1.4,
+          size: 7 + Math.random() * 6, alpha: 1,
+          color: Math.random() > 0.45 ? '#f5d08a' : '#f9b4c4'
+        });
+      }
+    }
+
+    function spawnRain(count = 24) {
+      const cx = state.width / 2, gy = getGroundY();
+      for (let i = 0; i < count; i++) {
+        state.waterDrops.push({
+          x: cx + (Math.random() - 0.5) * 200,
+          y: gy - 240 - Math.random() * 130,
+          vy: 4.5 + Math.random() * 3, len: 8 + Math.random() * 8, alpha: 0.85
+        });
+      }
+    }
+
+    function drawHeart(c, x, y, size, color, alpha, rot = 0) {
+      c.save(); c.translate(x, y); c.rotate(rot); c.globalAlpha = alpha; c.fillStyle = color;
+      c.beginPath(); const s = size * 0.5;
+      c.moveTo(0, s * 0.6);
+      c.bezierCurveTo(-s * 1.4, -s * 0.5, -s * 0.7, -s * 1.6, 0, -s * 0.6);
+      c.bezierCurveTo(s * 0.7, -s * 1.6, s * 1.4, -s * 0.5, 0, s * 0.6);
+      c.fill(); c.restore();
+    }
+
+    /* =========================================================================
+       6. CANVAS RENDERING LAYERS
+       ========================================================================= */
+    const canvas = document.getElementById('sceneCanvas');
+    const ctx = canvas.getContext('2d');
+
+    function drawSkyAndHills(palette, mood) {
+      const w = state.width, h = state.height, gy = getGroundY();
+      const grad = ctx.createLinearGradient(0, 0, 0, gy);
+      grad.addColorStop(0, palette.top); grad.addColorStop(0.58, palette.mid); grad.addColorStop(1, palette.bot);
+      ctx.fillStyle = grad; ctx.fillRect(0, 0, w, h);
+
+      // Stars
+      if (palette.starA > 0) {
+        state.stars.forEach(s => {
+          const tw = 0.4 + 0.6 * Math.sin(state.time * s.speed + s.phase);
+          ctx.fillStyle = `rgba(255,250,240,${palette.starA * tw})`;
+          ctx.beginPath(); ctx.arc(s.x * w, s.y * h, s.r, 0, Math.PI * 2); ctx.fill();
+        });
+      }
+
+      // Occasional Shooting Star
+      if (palette.starA > 0.3 && Math.random() < 0.004 && state.shootingStars.length < 2) {
+        state.shootingStars.push({ x: Math.random() * w * 0.7 + w * 0.15, y: Math.random() * h * 0.25, vx: 7, vy: 2.8, life: 1 });
+      }
+      for (let i = state.shootingStars.length - 1; i >= 0; i--) {
+        const ss = state.shootingStars[i];
+        ss.x += ss.vx; ss.y += ss.vy; ss.life -= 0.025;
+        ctx.strokeStyle = `rgba(255,244,214,${ss.life})`; ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.moveTo(ss.x, ss.y); ctx.lineTo(ss.x - ss.vx * 5, ss.y - ss.vy * 5); ctx.stroke();
+        if (ss.life <= 0) state.shootingStars.splice(i, 1);
+      }
+
+      // Crescent Moon
+      const mx = w * 0.83, my = h * 0.17, mr = Math.min(w, h) * 0.036;
+      ctx.save();
+      ctx.shadowColor = 'rgba(255,244,214,0.55)'; ctx.shadowBlur = 24;
+      ctx.fillStyle = '#fff6dc'; ctx.beginPath(); ctx.arc(mx, my, mr, 0, Math.PI * 2); ctx.fill();
+      ctx.shadowBlur = 0; ctx.fillStyle = palette.top;
+      ctx.beginPath(); ctx.arc(mx + mr * 0.38, my - mr * 0.22, mr * 0.88, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      // Soft Drifting Clouds
+      ctx.fillStyle = 'rgba(255,255,255,0.045)';
+      state.clouds.forEach(c => {
+        c.x += c.speed; if (c.x > 1.2) c.x = -0.2;
+        ctx.beginPath(); ctx.ellipse(c.x * w, c.y * h, c.w, c.w * 0.28, 0, 0, Math.PI * 2); ctx.fill();
+      });
+
+      // Sky Wish Lanterns floating behind hills/tree
+      state.skyLanterns.forEach(l => {
+        l.y += l.vy;
+        if (l.y < 0.06) l.y = 0.72;
+        const sx = l.x * w + Math.sin(state.time * 0.8 + l.phase) * 14;
+        const sy = l.y * h;
+        l.sx = sx; l.sy = sy;
+
+        const pal = l.palette || LANTERN_COLORS[0];
+        const g = ctx.createRadialGradient(sx, sy, 2, sx, sy, 22);
+        g.addColorStop(0, pal.core); g.addColorStop(0.5, pal.glow); g.addColorStop(1, 'rgba(255,160,100,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(sx, sy, 22, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = pal.body;
+        ctx.beginPath(); ctx.roundRect(sx - 6, sy - 8, 12, 15, 3); ctx.fill();
+      });
+
+      // Rolling Hills
+      ctx.fillStyle = palette.hill1;
+      ctx.beginPath(); ctx.moveTo(0, gy + 10);
+      ctx.quadraticCurveTo(w * 0.26, gy - 44, w * 0.56, gy - 12);
+      ctx.quadraticCurveTo(w * 0.82, gy + 16, w, gy - 26);
+      ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath(); ctx.fill();
+
+      ctx.fillStyle = palette.hill2;
+      ctx.beginPath(); ctx.moveTo(0, gy + 16);
+      ctx.quadraticCurveTo(w * 0.5, gy - 22, w, gy + 18);
+      ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath(); ctx.fill();
+
+      // Soil Patch
+      const soilG = ctx.createRadialGradient(w / 2, gy + 4, 4, w / 2, gy + 4, 68);
+      soilG.addColorStop(0, 'rgba(68, 42, 32, 0.95)'); soilG.addColorStop(1, 'rgba(68, 42, 32, 0)');
+      ctx.fillStyle = soilG; ctx.beginPath(); ctx.ellipse(w / 2, gy + 4, 68, 17, 0, 0, Math.PI * 2); ctx.fill();
+    }
+
+    function drawRitualElements() {
+      const cx = state.width / 2, gy = getGroundY();
+
+      // Step 1: Pebbles on soil
+      if (state.ritualStep === 1) {
+        ctx.save();
+        ctx.strokeStyle = 'rgba(245,208,138,0.5)'; ctx.setLineDash([5, 5]); ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.ellipse(cx, gy + 4, 64, 18, 0, 0, Math.PI * 2); ctx.stroke();
+        ctx.restore();
+        state.pebbles.forEach(p => {
+          if (p.cleared) return;
+          ctx.fillStyle = '#6b5b53';
+          ctx.beginPath(); ctx.arc(cx + p.ox, gy + 4 + p.oy, p.r, 0, Math.PI * 2); ctx.fill();
+        });
+      }
+
+      // Step 2: Glowing Heart-Seed
+      if (state.ritualStep === 2) {
+        if (!state.seed.dragging && !state.seed.falling) {
+          const tx = cx, ty = gy - 98 + Math.sin(state.time * 2.4) * 8;
+          state.seed.x += (tx - state.seed.x) * 0.14;
+          state.seed.y += (ty - state.seed.y) * 0.14;
+        } else if (state.seed.falling) {
+          state.seed.vy += 0.65; state.seed.y += state.seed.vy;
+          state.seed.x += (cx - state.seed.x) * 0.15;
+          if (state.seed.y >= gy + 2) {
+            state.seed.falling = false;
+            spawnSparkles(cx, gy + 2, 42, '#f5d08a');
+            advanceRitualToStep3();
+            return;
+          }
+        }
+        const sx = state.seed.x, sy = state.seed.y;
+        const glow = ctx.createRadialGradient(sx, sy, 2, sx, sy, 34);
+        glow.addColorStop(0, 'rgba(255,232,168,0.95)'); glow.addColorStop(0.5, 'rgba(249,198,208,0.45)'); glow.addColorStop(1, 'rgba(245,208,138,0)');
+        ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(sx, sy, 34, 0, Math.PI * 2); ctx.fill();
+        drawHeart(ctx, sx, sy, 22, '#fbe3a4', 1);
+      }
+
+      // Step 3: Tiny golden sprout emerging as water & sun fill
+      if (state.ritualStep === 3) {
+        const p = (state.waterProgress + state.sunProgress) / 200;
+        if (p > 0.05) {
+          ctx.save();
+          ctx.strokeStyle = '#7ec88b'; ctx.lineWidth = 3.5; ctx.lineCap = 'round';
+          ctx.beginPath(); ctx.moveTo(cx, gy + 2); ctx.quadraticCurveTo(cx - 4, gy - 22 * p, cx, gy - 44 * p); ctx.stroke();
+          ctx.fillStyle = '#9ee0a8';
+          ctx.beginPath(); ctx.ellipse(cx - 8 * p, gy - 36 * p, 9 * p, 4 * p, -0.5, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.ellipse(cx + 8 * p, gy - 38 * p, 9 * p, 4 * p, 0.5, 0, Math.PI * 2); ctx.fill();
+          ctx.restore();
+        }
+      }
+    }
+
+    function drawTree(growth, palette, nowMs) {
+      const cx = state.width / 2, gy = getGroundY() + 2, scale = getTreeScale();
+      const swayBase = Math.sin(state.time * 1.15) * (0.018 + state.windGust * 0.035);
+
+      ctx.save();
+      ctx.translate(cx, gy);
+      ctx.scale(scale, scale);
+
+      // Luminous Aura when cared for
+      if (state.auraBoost > 0.02) {
+        const ag = ctx.createRadialGradient(0, -140, 20, 0, -140, 210);
+        ag.addColorStop(0, `rgba(245,208,138,${0.25 * state.auraBoost})`);
+        ag.addColorStop(1, 'rgba(245,208,138,0)');
+        ctx.fillStyle = ag; ctx.beginPath(); ctx.arc(0, -140, 210, 0, Math.PI * 2); ctx.fill();
+      }
+
+      // 1. Branches
+      ctx.lineCap = 'round'; ctx.strokeStyle = palette.trunk;
+      for (let i = 0; i < state.branches.length; i++) {
+        const b = state.branches[i];
+        if (growth <= b.startT) continue;
+        const lp = Math.min(1, (growth - b.startT) / (b.endT - b.startT));
+        const sway = swayBase * b.depth * 3.5 + Math.sin(state.time * 1.8 + b.swayPhase) * b.swayAmp * 18;
+        const ex = b.x + (b.endX - b.x) * lp + sway * lp;
+        const ey = b.y + (b.endY - b.y) * lp;
+        const cpx = b.x + (b.ctrlX - b.x) * lp + sway * 0.5 * lp;
+        const cpy = b.y + (b.ctrlY - b.y) * lp;
+
+        ctx.lineWidth = Math.max(1.2, b.thickness * (0.35 + 0.65 * Math.min(1, growth * 1.2)));
+        ctx.beginPath(); ctx.moveTo(b.x + sway * 0.25, b.y); ctx.quadraticCurveTo(cpx, cpy, ex, ey); ctx.stroke();
+      }
+
+      // Carved Initials on Trunk
+      if (state.carved && growth > 0.25) {
+        ctx.save();
+        ctx.shadowColor = 'rgba(255,210,160,0.85)'; ctx.shadowBlur = 10;
+        drawHeart(ctx, 0, -56, 28, 'rgba(255,215,175,0.22)', 1);
+        ctx.strokeStyle = 'rgba(255,224,186,0.75)'; ctx.lineWidth = 1.2;
+        ctx.font = '600 10px "Cormorant Garamond", serif';
+        ctx.fillStyle = '#ffe8c8'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText(CONFIG.trunkInitials, 0, -58);
+        ctx.restore();
+      }
+
+      // 2. Blossoms
+      for (let i = 0; i < state.blossoms.length; i++) {
+        const bl = state.blossoms[i];
+        if (growth <= bl.threshold - 0.08) continue;
+        const bp = Math.min(1, (growth - (bl.threshold - 0.08)) / 0.14);
+        const sx = swayBase * 24 + Math.sin(state.time * 2.1 + bl.phase) * 2.5;
+        const sy = Math.cos(state.time * 1.7 + bl.phase) * 1.5;
+        ctx.globalAlpha = bl.alpha * bp; ctx.fillStyle = bl.color;
+        ctx.beginPath(); ctx.arc(bl.x + sx, bl.y + sy, bl.size * bp, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+
+      // 3. Milestone Memory Orbs
+      if (state.chapter === 4) {
+        for (let i = 0; i < state.orbs.length; i++) {
+          const o = state.orbs[i];
+          if (growth <= 0.08) {
+            o.sx = -9999;
+            o.sy = -9999;
+            continue;
+          }
+          const reach = Math.min(1, growth / o.branch.endT);
+          const anchorX = o.x * reach;
+          const anchorY = o.y * reach;
+          const mMs = new Date(o.milestone.date).getTime();
+          const unlocked = Date.now() >= mMs;
+          const discovered = state.discoveredIds.has(o.milestone.id);
+          const swayX = swayBase * 20 * reach + Math.sin(state.time * 1.9 + o.phase) * 3;
+          const hangOffset = (o.hangY || 18) * (0.55 + 0.45 * reach);
+          const lx = anchorX + swayX, ly = anchorY + hangOffset;
+          o.sx = cx + lx * scale; o.sy = gy + ly * scale;
+
+          const r = unlocked ? 11.5 : 9.5;
+
+          // Hanging golden thread
+          ctx.strokeStyle = unlocked ? 'rgba(255,232,175,0.75)' : 'rgba(180,210,255,0.6)';
+          ctx.lineWidth = 1.25;
+          ctx.beginPath();
+          ctx.moveTo(anchorX + swayX * 0.85, anchorY);
+          ctx.lineTo(lx, ly - r);
+          ctx.stroke();
+
+          // Soft outer aura
+          const pulse = 0.82 + 0.18 * Math.sin(state.time * 2.6 + o.phase);
+          const gr = (unlocked ? 24 : 18) * pulse;
+          const g = ctx.createRadialGradient(lx, ly, r * 0.5, lx, ly, gr);
+          if (unlocked) {
+            g.addColorStop(0, 'rgba(255,224,140,0.9)');
+            g.addColorStop(0.55, 'rgba(249,180,196,0.45)');
+            g.addColorStop(1, 'rgba(249,180,196,0)');
+          } else {
+            g.addColorStop(0, 'rgba(170,205,255,0.8)');
+            g.addColorStop(0.6, 'rgba(140,175,240,0.28)');
+            g.addColorStop(1, 'rgba(140,175,240,0)');
+          }
+          ctx.fillStyle = g;
+          ctx.beginPath();
+          ctx.arc(lx, ly, gr, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Expanding ripple ring on unread unlocked memories so it's unmistakably clickable
+          if (unlocked && !discovered) {
+            const rippleT = (state.time * 0.7 + o.phase) % 1;
+            ctx.save();
+            ctx.strokeStyle = `rgba(255,236,170,${(1 - rippleT) * 0.85})`;
+            ctx.lineWidth = 1.5;
+            ctx.beginPath();
+            ctx.arc(lx, ly, r + rippleT * 11, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // High-contrast dark medallion charm so it pops cleanly over the bright petals
+          ctx.save();
+          ctx.shadowColor = unlocked ? 'rgba(255,216,130,0.85)' : 'rgba(147,197,253,0.75)';
+          ctx.shadowBlur = 10;
+          ctx.fillStyle = unlocked ? 'rgba(20, 18, 42, 0.88)' : 'rgba(15, 24, 48, 0.86)';
+          ctx.beginPath();
+          ctx.arc(lx, ly, r, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.lineWidth = unlocked ? 1.8 : 1.4;
+          ctx.strokeStyle = unlocked ? (discovered ? 'rgba(253,230,138,0.75)' : '#fde68a') : '#93c5fd';
+          ctx.stroke();
+          ctx.restore();
+
+          // Crisp milestone emoji (or lock icon for future time capsules)
+          ctx.save();
+          ctx.font = `${unlocked ? 11 : 9.5}px "Plus Jakarta Sans", sans-serif`;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(unlocked ? o.milestone.icon : '🔒', lx, ly + 0.5);
+          ctx.restore();
+        }
+      }
+
+      ctx.restore();
+    }
+
+    function drawParticlesAndEffects(palette) {
+      const w = state.width, h = state.height, gy = getGroundY();
+
+      // Ambient Fireflies
+      if (palette.ffA > 0) {
+        state.fireflies.forEach(f => {
+          f.x += f.vx; f.y += f.vy;
+          if (f.x < 0) f.x = 1; if (f.x > 1) f.x = 0;
+          if (f.y < 0.25) f.vy = Math.abs(f.vy); if (f.y > 0.88) f.vy = -Math.abs(f.vy);
+          const gl = 0.25 + 0.75 * Math.abs(Math.sin(state.time * 1.6 + f.phase));
+          ctx.fillStyle = `rgba(255,232,150,${palette.ffA * gl})`;
+          ctx.beginPath(); ctx.arc(f.x * w, f.y * h, f.r, 0, Math.PI * 2); ctx.fill();
+        });
+      }
+
+      // Mini-Game Catchable Fireflies
+      if (state.game.active) {
+        state.game.entities.forEach(e => {
+          e.x += e.vx; e.y += e.vy + Math.sin(state.time * 3 + e.phase) * 0.4;
+          if (e.x < 30 || e.x > w - 30) e.vx *= -1;
+          if (e.y < 90 || e.y > gy - 30) e.vy *= -1;
+          const g = ctx.createRadialGradient(e.x, e.y, 2, e.x, e.y, e.r * 2.6);
+          g.addColorStop(0, e.rare ? '#ffd1dc' : '#fff3b0');
+          g.addColorStop(1, 'rgba(255,230,150,0)');
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(e.x, e.y, e.r * 2.6, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(e.x, e.y, e.r * 0.45, 0, Math.PI * 2); ctx.fill();
+        });
+      }
+
+      // Fireworks Finale
+      if (state.fireworks.active || state.fireworks.bursts.length > 0) {
+        if (state.fireworks.active && Math.random() < 0.085) {
+          const colors = ['#f5d08a', '#f9b4c4', '#93c5fd', '#c4b5fd', '#fda4af'];
+          const fx = w * (0.15 + Math.random() * 0.7), fy = h * (0.12 + Math.random() * 0.34);
+          const col = colors[Math.floor(Math.random() * colors.length)];
+          for (let i = 0; i < 34; i++) {
+            const a = (Math.PI * 2 * i) / 34 + Math.random() * 0.1;
+            const sp = 1.5 + Math.random() * 3.8;
+            state.fireworks.bursts.push({ x: fx, y: fy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, alpha: 1, color: col });
+          }
+        }
+        for (let i = state.fireworks.bursts.length - 1; i >= 0; i--) {
+          const b = state.fireworks.bursts[i];
+          b.x += b.vx; b.y += b.vy; b.vy += 0.045; b.alpha -= 0.015;
+          ctx.fillStyle = b.color; ctx.globalAlpha = Math.max(0, b.alpha);
+          ctx.beginPath(); ctx.arc(b.x, b.y, 2.2, 0, Math.PI * 2); ctx.fill();
+          if (b.alpha <= 0) state.fireworks.bursts.splice(i, 1);
+        }
+        ctx.globalAlpha = 1;
+        if (state.fireworks.active && performance.now() > state.fireworks.endTime) {
+          state.fireworks.active = false;
+          document.getElementById('nyBanner').classList.add('opacity-0');
+        }
+      }
+
+      // Petals
+      for (let i = state.petals.length - 1; i >= 0; i--) {
+        const p = state.petals[i];
+        p.x += p.vx + Math.sin(state.time * 2 + p.rot) * 0.55; p.y += p.vy; p.rot += p.vrot;
+        if (p.y > gy + 24) p.alpha -= 0.03;
+        if (p.isHeart) drawHeart(ctx, p.x, p.y, p.size * 1.4, p.color, Math.max(0, p.alpha), p.rot * 0.3);
+        else {
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+          ctx.globalAlpha = Math.max(0, p.alpha); ctx.fillStyle = p.color;
+          ctx.beginPath(); ctx.ellipse(0, 0, p.size, p.size * 0.55, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+        }
+        if (p.alpha <= 0) state.petals.splice(i, 1);
+      }
+
+      // Sparkles
+      for (let i = state.sparkles.length - 1; i >= 0; i--) {
+        const s = state.sparkles[i];
+        s.x += s.vx; s.y += s.vy; s.vy += 0.05; s.alpha -= s.decay;
+        ctx.fillStyle = s.color; ctx.globalAlpha = Math.max(0, s.alpha);
+        ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
+        if (s.alpha <= 0) state.sparkles.splice(i, 1);
+      }
+      ctx.globalAlpha = 1;
+
+      // Water Drops
+      for (let i = state.waterDrops.length - 1; i >= 0; i--) {
+        const d = state.waterDrops[i];
+        d.y += d.vy;
+        ctx.strokeStyle = `rgba(186,230,253,${d.alpha})`; ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.moveTo(d.x, d.y); ctx.lineTo(d.x, d.y + d.len); ctx.stroke();
+        if (d.y > gy + 4) { spawnSparkles(d.x, gy + 4, 2, '#bae6fd'); state.waterDrops.splice(i, 1); }
+      }
+
+      // Rising Hearts
+      for (let i = state.hearts.length - 1; i >= 0; i--) {
+        const ht = state.hearts[i];
+        ht.x += ht.vx + Math.sin(state.time * 3 + i) * 0.35; ht.y += ht.vy; ht.alpha -= 0.008;
+        drawHeart(ctx, ht.x, ht.y, ht.size, ht.color, Math.max(0, ht.alpha));
+        if (ht.alpha <= 0) state.hearts.splice(i, 1);
+      }
+    }
+
+    /* =========================================================================
+       7. CHAPTER FLOW CONTROLLERS
+       ========================================================================= */
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg; t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2900);
+    }
+
+    function updateMemoriesCount() {
+      const totalUnlocked = CONFIG.milestones.filter(m => Date.now() >= new Date(m.date).getTime()).length;
+      document.getElementById('memoriesProgress').textContent = `Memories: ${state.discoveredIds.size}/${totalUnlocked}`;
+    }
+
+    // Chapter 1: Passcode Gate
+    let pinEntry = '';
+    function updatePinUI() {
+      document.querySelectorAll('.pin-dot').forEach((el, i) => {
+        const filled = i < pinEntry.length;
+        el.textContent = filled ? '❤' : '♡';
+        el.classList.toggle('text-rose-300', filled);
+        el.classList.toggle('scale-110', filled);
+        el.classList.toggle('text-white/25', !filled);
+      });
+    }
+
+    document.querySelectorAll('.pin-key').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (pinEntry.length >= 4) return;
+        pinEntry += btn.dataset.key;
+        updatePinUI();
+        if (pinEntry.length === 4) {
+          if (pinEntry === CONFIG.passcode) {
+            document.getElementById('gateOverlay').classList.add('unlocked');
+            if (state.planted) enterSanctuary();
+            else enterRitual();
+          } else {
+            const card = document.getElementById('gateCard');
+            card.classList.add('animate-shake');
+            setTimeout(() => { card.classList.remove('animate-shake'); pinEntry = ''; updatePinUI(); }, 450);
+          }
+        }
+      });
+    });
+
+    document.getElementById('pinDelBtn').addEventListener('click', () => { pinEntry = pinEntry.slice(0, -1); updatePinUI(); });
+    document.getElementById('pinHintBtn').addEventListener('click', () => {
+      const h = document.getElementById('pinHintText');
+      h.textContent = CONFIG.passcodeHint; h.classList.remove('opacity-0');
+    });
+
+    // Chapter 2: 3-Step Planting Ritual
+    function enterRitual() {
+      state.chapter = 2; state.ritualStep = 1;
+      state.soilProgress = 0; state.waterProgress = 0; state.sunProgress = 0;
+      state.pebbles.forEach(p => p.cleared = false);
+      document.getElementById('topHud').classList.add('opacity-0');
+      document.getElementById('actionDock').classList.add('opacity-0', 'pointer-events-none', 'translate-y-6');
+      const panel = document.getElementById('ritualPanel');
+      panel.classList.remove('hidden', 'opacity-0', 'pointer-events-none');
+      renderRitualStepUI();
+    }
+
+    function renderRitualStepUI() {
+      const d1 = document.getElementById('stepDot1'), d2 = document.getElementById('stepDot2'), d3 = document.getElementById('stepDot3');
+      d1.className = 'w-2.5 h-2.5 rounded-full ' + (state.ritualStep >= 1 ? 'bg-amber-300' : 'bg-white/25');
+      d2.className = 'w-2.5 h-2.5 rounded-full ' + (state.ritualStep >= 2 ? 'bg-amber-300' : 'bg-white/25');
+      d3.className = 'w-2.5 h-2.5 rounded-full ' + (state.ritualStep >= 3 ? 'bg-amber-300' : 'bg-white/25');
+
+      document.getElementById('step2PlantBtn').classList.toggle('hidden', state.ritualStep !== 2);
+      document.getElementById('holdWaterBtn').classList.toggle('hidden', state.ritualStep !== 3);
+      document.getElementById('holdSunBtn').classList.toggle('hidden', state.ritualStep !== 3);
+      document.getElementById('ritualProgressWrap').classList.toggle('hidden', state.ritualStep === 2);
+
+      if (state.ritualStep === 1) {
+        document.getElementById('ritualStepLabel').textContent = 'Step 1 of 3';
+        document.getElementById('ritualTitle').textContent = CONFIG.ritual.step1Title;
+        document.getElementById('ritualDesc').textContent = CONFIG.ritual.step1Desc;
+        document.getElementById('ritualProgressBar').style.width = `${state.soilProgress}%`;
+      } else if (state.ritualStep === 2) {
+        document.getElementById('ritualStepLabel').textContent = 'Step 2 of 3';
+        document.getElementById('ritualTitle').textContent = CONFIG.ritual.step2Title;
+        document.getElementById('ritualDesc').textContent = CONFIG.ritual.step2Desc;
+        state.seed.x = state.width / 2; state.seed.y = getGroundY() - 98;
+      } else {
+        document.getElementById('ritualStepLabel').textContent = 'Step 3 of 3';
+        document.getElementById('ritualTitle').textContent = CONFIG.ritual.step3Title;
+        document.getElementById('ritualDesc').textContent = CONFIG.ritual.step3Desc;
+        document.getElementById('ritualProgressBar').style.width = `${(state.waterProgress + state.sunProgress) / 2}%`;
+      }
+    }
+
+    function advanceRitualToStep3() {
+      state.ritualStep = 3;
+      renderRitualStepUI();
+    }
+
+    document.getElementById('step2PlantBtn').addEventListener('click', () => {
+      if (state.ritualStep === 2 && !state.seed.falling) { state.seed.falling = true; state.seed.vy = 1.5; }
+    });
+
+    function bindHoldButton(el, flagName) {
+      const start = (e) => { e.preventDefault(); state[flagName] = true; };
+      const end = () => { state[flagName] = false; };
+      el.addEventListener('pointerdown', start);
+      window.addEventListener('pointerup', end);
+      window.addEventListener('pointercancel', end);
+    }
+    bindHoldButton(document.getElementById('holdWaterBtn'), 'holdingWater');
+    bindHoldButton(document.getElementById('holdSunBtn'), 'holdingSun');
+
+    // Chapter 3: 8-Second Cinematic Time-Lapse
+    function startTimelapse() {
+      state.chapter = 3;
+      state.planted = true;
+      localStorage.setItem(KEYS.PLANTED, 'true');
+      document.getElementById('ritualPanel').classList.add('hidden', 'opacity-0', 'pointer-events-none');
+      document.getElementById('timelapseBanner').classList.remove('opacity-0');
+      state.timelapse.active = true;
+      state.timelapse.startTime = performance.now();
+    }
+
+    // Chapter 4: Live Forever Tree Sanctuary
+    function enterSanctuary() {
+      state.chapter = 4;
+      document.getElementById('ritualPanel').classList.add('hidden', 'opacity-0', 'pointer-events-none');
+      document.getElementById('timelapseBanner').classList.add('opacity-0');
+      document.getElementById('topHud').classList.remove('opacity-0');
+      document.getElementById('actionDock').classList.remove('opacity-0', 'pointer-events-none', 'translate-y-6');
+      updateMemoriesCount();
+    }
+
+    /* =========================================================================
+       8. INTERACTIVE MODALS, MINI-GAME, WISH LANTERNS & LETTER
+       ========================================================================= */
+    function openInfoModal({ icon, date, title, body, footer, imageUrl = '' }) {
+      document.getElementById('modalIcon').textContent = icon;
+      document.getElementById('modalDate').textContent = date;
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalBody').textContent = body;
+      document.getElementById('modalFooter').textContent = footer || `— ${CONFIG.yourName}`;
+      const img = document.getElementById('modalImg');
+      if (imageUrl) { img.src = imageUrl; img.classList.remove('hidden'); }
+      else img.classList.add('hidden');
+      document.getElementById('infoModal').classList.add('open');
+    }
+
+    document.getElementById('closeInfoModal').addEventListener('click', () => document.getElementById('infoModal').classList.remove('open'));
+    document.getElementById('infoModal').addEventListener('click', (e) => { if (e.target.id === 'infoModal') e.target.classList.remove('open'); });
+
+    function openMilestone(m) {
+      const mMs = new Date(m.date).getTime();
+      const dStr = new Date(mMs).toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' });
+      if (Date.now() >= mMs) {
+        state.discoveredIds.add(m.id);
+        localStorage.setItem(KEYS.DISCOVERED, JSON.stringify([...state.discoveredIds]));
+        updateMemoriesCount();
+        openInfoModal({ icon: m.icon, date: dStr, title: m.title, body: m.message, imageUrl: m.imageUrl });
+      } else {
+        const daysLeft = Math.ceil((mMs - Date.now()) / DAY_MS);
+        openInfoModal({
+          icon: '🔒', date: `Unlocks ${dStr}`, title: `${m.title} (Time Capsule)`,
+          body: `This future memory is sealed in starlight.\n\nCome back in ${daysLeft} day${daysLeft === 1 ? '' : 's'} to watch it bloom and unlock what I wrote for you.`,
+          footer: 'Worth the wait ✨'
+        });
+      }
+    }
+
+    // Sky Wish Lanterns
+    document.getElementById('dockWishBtn').addEventListener('click', () => document.getElementById('wishModal').classList.add('open'));
+    document.getElementById('closeWishModal').addEventListener('click', () => document.getElementById('wishModal').classList.remove('open'));
+    document.getElementById('wishModal').addEventListener('click', (e) => { if (e.target.id === 'wishModal') e.target.classList.remove('open'); });
+    document.getElementById('releaseWishBtn').addEventListener('click', async () => {
+      const input = document.getElementById('wishInput');
+      const authorInput = document.getElementById('wishAuthorInput');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const author = authorInput.value.trim() || CONFIG.herName;
+      const colorIdx = Math.floor(Math.random() * LANTERN_COLORS.length);
+      const newWish = {
+        text,
+        author,
+        createdAt: Date.now(),
+        colorIdx
+      };
+
+      input.value = '';
+      document.getElementById('wishModal').classList.remove('open');
+
+      if (wishesCollectionRef && isCloudConnected) {
+        try {
+          await addDoc(wishesCollectionRef, newWish);
+          showToast('Your 2027 wish lantern is floating in our shared sky 🏮');
+          return;
+        } catch (err) {
+          console.warn('Cloud save failed, falling back to local:', err);
+          setSyncStatus('error', 'Write Blocked (Check Firestore Rules)');
+        }
+      }
+
+      // Local Storage Fallback
+      const localWishes = [...state.wishes, { ...newWish, id: `local_${Date.now()}` }];
+      localStorage.setItem(KEYS.WISHES, JSON.stringify(localWishes));
+      syncLanternsFromWishes(localWishes, true);
+      showToast('Your 2027 wish lantern is floating in our sky 🏮');
+    });
+
+    // Firefly Mini-Game
+    function startFireflyGame() {
+      state.game.active = true; state.game.score = 0; state.game.timeLeft = 25;
+      state.game.lastTick = performance.now();
+      state.game.entities = Array.from({ length: 8 }, () => ({
+        x: 60 + Math.random() * (state.width - 120),
+        y: 120 + Math.random() * (getGroundY() - 180),
+        vx: (Math.random() - 0.5) * 2.2, vy: (Math.random() - 0.5) * 1.8,
+        r: 12 + Math.random() * 6, rare: Math.random() < 0.25, phase: Math.random() * 6
+      }));
+      document.getElementById('gameScore').textContent = `0 / ${state.game.target}`;
+      document.getElementById('gameTimer').textContent = '25s';
+      document.getElementById('gameHud').classList.remove('opacity-0', 'pointer-events-none');
+      showToast('Tap the glowing fireflies & wish-petals! ✨');
+    }
+
+    function stopFireflyGame(won = false) {
+      state.game.active = false;
+      document.getElementById('gameHud').classList.add('opacity-0', 'pointer-events-none');
+      if (won) {
+        state.promiseUnlocked = true;
+        localStorage.setItem(KEYS.PROMISE, 'true');
+        spawnSparkles(state.width / 2, state.height / 2, 50);
+        openInfoModal({ icon: '🌟', date: CONFIG.secretPromiseBadge, title: CONFIG.secretPromiseTitle, body: CONFIG.secretPromise });
+      }
+    }
+
+    document.getElementById('dockGameBtn').addEventListener('click', startFireflyGame);
+    document.getElementById('stopGameBtn').addEventListener('click', () => stopFireflyGame(false));
+
+    // Wax-Sealed 3-Page New Year 2027 Letter & Fireworks Finale
+    let letterPage = 0;
+    function updateLetterCountdown() {
+      const diff = NY_MS - Date.now();
+      const txt = diff > 0
+        ? `${Math.floor(diff / DAY_MS)}d ${Math.floor((diff % DAY_MS) / 3600000)}h ${CONFIG.letter.countdownSuffix}`
+        : CONFIG.letter.reachedText;
+      document.getElementById('nyCountdownBadge').textContent = txt;
+      document.getElementById('letterCountdownSmall').textContent = txt;
+    }
+
+    function renderLetterPage() {
+      const p = CONFIG.letterPages[letterPage];
+      const total = CONFIG.letterPages.length;
+      document.getElementById('letterPageBadge').textContent = `Page ${letterPage + 1} of ${total}`;
+      document.getElementById('letterHeading').textContent = p.heading;
+      document.getElementById('letterContent').textContent = p.body;
+      document.getElementById('letterSign').textContent = letterPage === total - 1 ? `${CONFIG.letter.signOffPrefix} ${CONFIG.yourName}` : '';
+      document.getElementById('prevPageBtn').style.visibility = letterPage === 0 ? 'hidden' : 'visible';
+      document.getElementById('nextPageBtn').classList.toggle('hidden', letterPage === total - 1);
+      document.getElementById('fireworksBtn').classList.toggle('hidden', letterPage !== total - 1);
+      document.getElementById('letterDots').innerHTML = CONFIG.letterPages
+        .map((_, i) => `<span class="w-2 h-2 rounded-full ${i === letterPage ? 'bg-rose-800' : 'bg-amber-900/25'}"></span>`).join('');
+    }
+
+    document.getElementById('dockLetterBtn').addEventListener('click', () => {
+      updateLetterCountdown();
+      document.getElementById('envelopeView').classList.remove('hidden');
+      document.getElementById('openedLetterView').classList.add('hidden');
+      document.getElementById('letterModal').classList.add('open');
+    });
+
+    document.getElementById('waxSealBtn').addEventListener('click', () => {
+      spawnSparkles(state.width / 2, state.height / 2, 32, '#fda4af');
+      letterPage = 0; renderLetterPage();
+      document.getElementById('envelopeView').classList.add('hidden');
+      document.getElementById('openedLetterView').classList.remove('hidden');
+    });
+
+    document.getElementById('prevPageBtn').addEventListener('click', () => { if (letterPage > 0) { letterPage--; renderLetterPage(); } });
+    document.getElementById('nextPageBtn').addEventListener('click', () => { if (letterPage < CONFIG.letterPages.length - 1) { letterPage++; renderLetterPage(); } });
+    document.getElementById('closeLetterModal').addEventListener('click', () => document.getElementById('letterModal').classList.remove('open'));
+
+    document.getElementById('fireworksBtn').addEventListener('click', () => {
+      document.getElementById('letterModal').classList.remove('open');
+      state.fireworks.active = true;
+      state.fireworks.endTime = performance.now() + 12000;
+      document.getElementById('nyHerName').textContent = CONFIG.herName;
+      document.getElementById('nyBanner').classList.remove('opacity-0');
+      showToast(CONFIG.fireworks.toast);
+    });
+
+    /* =========================================================================
+       9. DOCK CARE ACTIONS, CARVING, TIME MACHINE & SKY TOGGLE
+       ========================================================================= */
+    function randomLoveNote() {
+      return CONFIG.loveNotes[Math.floor(Math.random() * CONFIG.loveNotes.length)];
+    }
+
+    document.getElementById('dockWaterBtn').addEventListener('click', () => {
+      spawnRain(28); state.auraBoost = 1; showToast(randomLoveNote());
+    });
+    document.getElementById('dockLoveBtn').addEventListener('click', () => {
+      spawnHearts(state.width / 2, getGroundY() - 20, 18); state.auraBoost = 1; showToast(randomLoveNote());
+    });
+    document.getElementById('dockSunBtn').addEventListener('click', () => {
+      spawnSparkles(state.width / 2, getGroundY() - 160, 42, '#fde68a'); state.auraBoost = 1.2; showToast('Warm sunlight for our forever tree ☀️');
+    });
+    document.getElementById('dockCarveBtn').addEventListener('click', () => {
+      state.carved = true;
+      spawnSparkles(state.width / 2, getGroundY() - 56 * getTreeScale(), 24, '#ffe8c8');
+      showToast(`Carved "${CONFIG.trunkInitials}" into our tree 🪵`);
+    });
+
+    // Time Machine Drawer
+    const tmDrawer = document.getElementById('timeMachineDrawer');
+    const timeSlider = document.getElementById('timeSlider');
+    document.getElementById('dockTimeBtn').addEventListener('click', () => {
+      const open = tmDrawer.classList.contains('opacity-0');
+      tmDrawer.classList.toggle('opacity-0', !open);
+      tmDrawer.classList.toggle('translate-y-4', !open);
+      tmDrawer.classList.toggle('pointer-events-none', !open);
+      if (open && !state.timeMachine.active) {
+        timeSlider.value = Math.floor(getElapsedDays(Date.now()));
+        document.getElementById('tmDateLabel').textContent = 'Today (Live)';
+      }
+    });
+
+    timeSlider.addEventListener('input', () => {
+      const val = parseInt(timeSlider.value, 10);
+      const maxVal = parseInt(timeSlider.max, 10);
+      state.timeMachine.active = true;
+      state.timeMachine.isEternity = val >= maxVal;
+      state.timeMachine.customMs = START_MS + val * DAY_MS;
+
+      if (state.timeMachine.isEternity) {
+        document.getElementById('tmDateLabel').textContent = 'Eternity';
+        document.getElementById('modeIndicator').textContent = 'Eternity ✨';
+      } else {
+        const d = new Date(state.timeMachine.customMs);
+        document.getElementById('tmDateLabel').textContent = d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+        document.getElementById('modeIndicator').textContent = 'Time Machine';
+      }
+    });
+
+    document.getElementById('returnLiveBtn').addEventListener('click', () => {
+      state.timeMachine.active = false;
+      state.timeMachine.isEternity = false;
+      timeSlider.value = Math.floor(getElapsedDays(Date.now()));
+      document.getElementById('tmDateLabel').textContent = 'Today (Live)';
+      document.getElementById('modeIndicator').textContent = 'Live Now';
+    });
+
+    // Sky Mode Cycle
+    const skyModes = ['auto', 'night', 'sunset', 'dawn'];
+    document.getElementById('dockSkyBtn').addEventListener('click', () => {
+      const next = skyModes[(skyModes.indexOf(state.skyMode) + 1) % skyModes.length];
+      state.skyMode = next;
+      document.getElementById('skyBtnLabel').textContent = next.charAt(0).toUpperCase() + next.slice(1);
+    });
+
+    // Top HUD Buttons
+    document.getElementById('replayTimelapseBtn').addEventListener('click', () => startTimelapse());
+    document.getElementById('resetRitualBtn').addEventListener('click', () => {
+      localStorage.removeItem(KEYS.PLANTED);
+      state.planted = false;
+      enterRitual();
+      showToast('Planting ritual reset 🌱');
+    });
+
+    /* =========================================================================
+       10. CANVAS POINTER / TOUCH INTERACTIONS
+       ========================================================================= */
+    function getPos(e) {
+      const r = canvas.getBoundingClientRect();
+      return { x: e.clientX - r.left, y: e.clientY - r.top };
+    }
+
+    function rubSoilAt(x, y) {
+      const cx = state.width / 2, gy = getGroundY();
+      if (Math.hypot(x - cx, y - gy) < 95) {
+        state.soilProgress = Math.min(100, state.soilProgress + 6);
+        document.getElementById('ritualProgressBar').style.width = `${state.soilProgress}%`;
+        const idx = Math.floor((state.soilProgress / 100) * state.pebbles.length);
+        for (let i = 0; i < idx; i++) state.pebbles[i].cleared = true;
+        spawnSparkles(x, y, 4, '#d6b49c');
+        if (state.soilProgress >= 100) {
+          state.ritualStep = 2; renderRitualStepUI();
+        }
+      }
+    }
+
+    canvas.addEventListener('pointerdown', (e) => {
+      const pos = getPos(e);
+
+      // Chapter 2: Ritual interactions
+      if (state.chapter === 2) {
+        if (state.ritualStep === 1) { rubSoilAt(pos.x, pos.y); return; }
+        if (state.ritualStep === 2 && Math.hypot(pos.x - state.seed.x, pos.y - state.seed.y) < 46) {
+          state.seed.dragging = true; canvas.setPointerCapture(e.pointerId);
+        }
+        return;
+      }
+
+      if (state.chapter !== 4) return;
+
+      // Mini-game firefly catch
+      if (state.game.active) {
+        for (let i = state.game.entities.length - 1; i >= 0; i--) {
+          const ent = state.game.entities[i];
+          if (Math.hypot(pos.x - ent.x, pos.y - ent.y) < ent.r * 2.4) {
+            state.game.score += ent.rare ? 2 : 1;
+            spawnSparkles(ent.x, ent.y, 16, ent.rare ? '#ffd1dc' : '#fff3b0');
+            state.game.entities[i] = {
+              x: 60 + Math.random() * (state.width - 120),
+              y: 120 + Math.random() * (getGroundY() - 180),
+              vx: (Math.random() - 0.5) * 2.4, vy: (Math.random() - 0.5) * 2,
+              r: 12 + Math.random() * 6, rare: Math.random() < 0.28, phase: Math.random() * 6
+            };
+            document.getElementById('gameScore').textContent = `${Math.min(state.game.score, state.game.target)} / ${state.game.target}`;
+            if (state.game.score >= state.game.target) {
+              stopFireflyGame(true);
+            }
+            return;
+          }
+        }
+        return;
+      }
+
+      // Click Memory Orb (pick closest orb to click/tap)
+      let closestOrb = null;
+      let closestDist = 32;
+      for (let i = 0; i < state.orbs.length; i++) {
+        const o = state.orbs[i];
+        const d = Math.hypot(pos.x - o.sx, pos.y - o.sy);
+        if (d < closestDist) {
+          closestDist = d;
+          closestOrb = o;
+        }
+      }
+      if (closestOrb) {
+        spawnSparkles(closestOrb.sx, closestOrb.sy, 16);
+        openMilestone(closestOrb.milestone);
+        return;
+      }
+
+      // Click Floating Sky Wish Lantern
+      for (let i = 0; i < state.skyLanterns.length; i++) {
+        const l = state.skyLanterns[i];
+        if (Math.hypot(pos.x - l.sx, pos.y - l.sy) < 24) {
+          openInfoModal({
+            icon: '🏮',
+            date: `Wish from ${l.date}`,
+            title: 'A Sky Lantern Wish',
+            body: l.text,
+            footer: `— ${l.author || CONFIG.herName} ✨`
+          });
+          return;
+        }
+      }
+
+      // Click Trunk to Carve
+      const cx = state.width / 2, gy = getGroundY();
+      if (Math.abs(pos.x - cx) < 26 && pos.y > gy - 110 && pos.y < gy) {
+        if (!state.carved) {
+          state.carved = true;
+          spawnSparkles(cx, gy - 56 * getTreeScale(), 24, '#ffe8c8');
+          showToast(`Carved "${CONFIG.trunkInitials}" into our tree 🪵`);
+          return;
+        }
+      }
+
+      // Tap Canopy for Petals & Hearts
+      state.windGust = 1.6;
+      spawnPetals(pos.x, pos.y, 14);
+    });
+
+    canvas.addEventListener('pointermove', (e) => {
+      const pos = getPos(e);
+      if (state.chapter === 2 && state.ritualStep === 1 && e.buttons > 0) { rubSoilAt(pos.x, pos.y); return; }
+      if (state.seed.dragging) {
+        state.seed.x = pos.x; state.seed.y = pos.y;
+        if (Math.hypot(pos.x - state.width / 2, pos.y - getGroundY()) < 58) {
+          state.seed.dragging = false;
+          spawnSparkles(state.width / 2, getGroundY() + 2, 42, '#f5d08a');
+          advanceRitualToStep3();
+        }
+        return;
+      }
+      if (state.chapter === 4) {
+        const overOrb = state.orbs.some(o => Math.hypot(pos.x - o.sx, pos.y - o.sy) < 32);
+        const overLantern = state.skyLanterns.some(l => Math.hypot(pos.x - l.sx, pos.y - l.sy) < 24);
+        canvas.style.cursor = (overOrb || overLantern) ? 'pointer' : 'default';
+      } else {
+        canvas.style.cursor = 'default';
+      }
+    });
+
+    /* =========================================================================
+       11. LIVE HUD & MAIN 60FPS ANIMATION LOOP
+       ========================================================================= */
+    function updateHUD(nowMs) {
+      if (state.timeMachine.active && state.timeMachine.isEternity) {
+        document.getElementById('liveTimer').innerHTML =
+          `<div class="flex items-baseline gap-1"><span class="text-xl sm:text-2xl font-medium leading-none text-amber-100">∞</span></div>`;
+        document.getElementById('stageBadge').textContent = 'Eternal Forever Tree';
+        return;
+      }
+
+      const diff = Math.max(0, nowMs - START_MS);
+      const totalDays = Math.floor(diff / DAY_MS);
+      const years = Math.floor(totalDays / 365);
+      const days = totalDays % 365;
+      const hrs = Math.floor((diff % DAY_MS) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+
+      document.getElementById('liveTimer').innerHTML = [
+        { v: years, l: 'y' }, { v: days, l: 'd' },
+        { v: String(hrs).padStart(2, '0'), l: 'h' },
+        { v: String(mins).padStart(2, '0'), l: 'm' },
+        { v: String(secs).padStart(2, '0'), l: 's' }
+      ].map(p => `<div class="flex items-baseline gap-0.5"><span class="text-sm sm:text-lg font-medium tabular-nums">${p.v}</span><span class="text-[10px] text-white/60">${p.l}</span></div>`).join('');
+
+      document.getElementById('stageBadge').textContent = getStageName(totalDays);
+    }
+
+    function handleResize() {
+      state.width = window.innerWidth; state.height = window.innerHeight;
+      state.dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.floor(state.width * state.dpr);
+      canvas.height = Math.floor(state.height * state.dpr);
+      ctx.setTransform(state.dpr, 0, 0, state.dpr, 0, 0);
+    }
+
+    let lastHudTick = 0;
+    function animate(now) {
+      state.time = now * 0.001;
+      state.windGust *= 0.96;
+      state.auraBoost *= 0.985;
+
+      // Step 3 Hold Water / Hold Sun progression
+      if (state.chapter === 2 && state.ritualStep === 3) {
+        if (state.holdingWater && state.waterProgress < 100) {
+          state.waterProgress = Math.min(100, state.waterProgress + 1.4);
+          if (Math.random() < 0.35) spawnRain(2);
+        }
+        if (state.holdingSun && state.sunProgress < 100) {
+          state.sunProgress = Math.min(100, state.sunProgress + 1.4);
+          if (Math.random() < 0.35) spawnSparkles(state.width / 2, getGroundY() - 30, 2, '#fde68a');
+        }
+        document.getElementById('ritualProgressBar').style.width = `${(state.waterProgress + state.sunProgress) / 2}%`;
+        if (state.waterProgress >= 100 && state.sunProgress >= 100) {
+          state.holdingWater = false; state.holdingSun = false;
+          startTimelapse();
+        }
+      }
+
+      // Firefly Mini-Game countdown
+      if (state.game.active && now - state.game.lastTick >= 1000) {
+        state.game.lastTick = now;
+        state.game.timeLeft--;
+        document.getElementById('gameTimer').textContent = `${state.game.timeLeft}s`;
+        if (state.game.timeLeft <= 0) {
+          stopFireflyGame(false);
+          showToast('Time is up! Tap Fireflies anytime to try again ✨');
+        }
+      }
+
+      // Determine active timestamp & sky mood
+      let displayMs = state.timeMachine.active ? state.timeMachine.customMs : Date.now();
+      let mood = getActiveSkyMood();
+
+      if (state.chapter === 3 && state.timelapse.active) {
+        const p = Math.min(1, (now - state.timelapse.startTime) / state.timelapse.duration);
+        const eased = 1 - Math.pow(1 - p, 2.6);
+        displayMs = START_MS + (Date.now() - START_MS) * eased;
+        const d = new Date(displayMs);
+        document.getElementById('tlDate').textContent = d.toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' });
+        if (p < 0.25) { document.getElementById('tlSubtitle').textContent = CONFIG.timelapseSeasons.summer; mood = 'dawn'; if (Math.random() < 0.2) spawnRain(2); }
+        else if (p < 0.5) { document.getElementById('tlSubtitle').textContent = CONFIG.timelapseSeasons.autumn; mood = 'sunset'; }
+        else if (p < 0.75) { document.getElementById('tlSubtitle').textContent = CONFIG.timelapseSeasons.winter; mood = 'night'; }
+        else { document.getElementById('tlSubtitle').textContent = CONFIG.timelapseSeasons.spring; mood = 'dawn'; if (Math.random() < 0.15) spawnPetals(state.width / 2, getGroundY() - 160, 2); }
+        if (p >= 1) {
+          state.timelapse.active = false;
+          spawnPetals(state.width / 2, getGroundY() - 180, 26);
+          enterSanctuary();
+        }
+      }
+
+      const palette = getSkyPalette(mood);
+      drawSkyAndHills(palette, mood);
+
+      if (state.chapter === 2) {
+        drawRitualElements();
+      } else if (state.chapter >= 3 || (state.chapter === 1 && state.planted)) {
+        if (state.timeMachine.active && state.timeMachine.isEternity) {
+          state.auraBoost = Math.max(state.auraBoost, 0.85);
+        }
+        const growth = (state.timeMachine.active && state.timeMachine.isEternity)
+          ? 1.16
+          : computeGrowthFactor(getElapsedDays(displayMs));
+        drawTree(growth, palette, displayMs);
+        if (growth > 0.7 && Math.random() < 0.025) spawnPetals(state.width / 2, getGroundY() - 180 * getTreeScale(), 1);
+      }
+
+      drawParticlesAndEffects(palette);
+
+      if (state.chapter === 4 && now - lastHudTick > 250) {
+        updateHUD(displayMs);
+        lastHudTick = now;
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    window.addEventListener('resize', handleResize);
+    function applyEditableText() {
+      document.title = CONFIG.browserTitle;
+      document.getElementById('hudTitle').textContent = CONFIG.hudTitle || `For ${CONFIG.herName}`;
+      document.getElementById('gateEyebrow').textContent = CONFIG.gateEyebrow;
+      document.getElementById('gateTitle').textContent = CONFIG.gateTitle;
+      document.getElementById('gateSubtitle').textContent = CONFIG.gateSubtitle;
+
+      document.getElementById('dockLetterLabel').textContent = CONFIG.letter.dockLabel;
+      document.getElementById('letterSealedEyebrow').textContent = CONFIG.letter.sealedEyebrow;
+      document.getElementById('letterEnvelopeTitle').textContent = CONFIG.letter.envelopeTitle;
+      document.getElementById('letterSealHint').textContent = CONFIG.letter.sealHint;
+
+      document.getElementById('nyHeading').textContent = CONFIG.fireworks.heading;
+      document.getElementById('nySubheadingPrefix').textContent = CONFIG.fireworks.subheadingPrefix;
+      document.getElementById('nyHerName').textContent = CONFIG.herName;
+
+      document.getElementById('wishModalTitle').textContent = CONFIG.wishModal.title;
+      document.getElementById('wishModalSubtitle').textContent = CONFIG.wishModal.subtitle;
+      document.getElementById('wishInput').placeholder = CONFIG.wishModal.wishPlaceholder;
+      document.getElementById('wishAuthorInput').placeholder = `From (optional, defaults to ${CONFIG.herName})`;
+    }
+
+    function initApp() {
+      applyEditableText();
+      handleResize();
+      initAtmosphere();
+      generateTreeSkeleton();
+      initCloudSync();
+      requestAnimationFrame(animate);
+    }
+
+    if (document.readyState === 'complete') {
+      initApp();
+    } else {
+      window.addEventListener('load', initApp);
+    }
+  </script>
+</body>
+</html>
